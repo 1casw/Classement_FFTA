@@ -13,7 +13,7 @@
     "departemental": "57000 - COMITE DEPARTEMENTAL MOSELLE"
   },
   "lignes_recuperees": {
-    "federation": 574,
+    "federation": 592,
     "regional": 44,
     "departemental": 10
   },
@@ -91,6 +91,19 @@
       "Rang Nat.": "6",
       "Rang Reg.": "",
       "Rang Dep.": "",
+      "Licence": "0694591R",
+      "Nom": "TUAL GAETAN",
+      "Club": "1047144",
+      "Ville": "BOE",
+      "S1": "595",
+      "S2": "593",
+      "S3": "590",
+      "Moy.": "592"
+    },
+    {
+      "Rang Nat.": "7",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
       "Licence": "0811280B",
       "Nom": "CADRONET NATHAN",
       "Club": "0892199",
@@ -101,7 +114,7 @@
       "Moy.": "592"
     },
     {
-      "Rang Nat.": "7",
+      "Rang Nat.": "8",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0900836V",
@@ -114,19 +127,6 @@
       "Moy.": "592"
     },
     {
-      "Rang Nat.": "8",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0694591R",
-      "Nom": "TUAL GAETAN",
-      "Club": "1047144",
-      "Ville": "BOE",
-      "S1": "595",
-      "S2": "593",
-      "S3": "588",
-      "Moy.": "592"
-    },
-    {
       "Rang Nat.": "9",
       "Rang Reg.": "",
       "Rang Dep.": "",
@@ -135,12 +135,25 @@
       "Club": "1313078",
       "Ville": "MIRAMAS",
       "S1": "592",
-      "S2": "589",
-      "S3": "587",
-      "Moy.": "589"
+      "S2": "592",
+      "S3": "590",
+      "Moy.": "591"
     },
     {
       "Rang Nat.": "10",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0700287G",
+      "Nom": "BARAER QUENTIN",
+      "Club": "0335067",
+      "Ville": "RENNES CIE",
+      "S1": "592",
+      "S2": "589",
+      "S3": "588",
+      "Moy.": "589"
+    },
+    {
+      "Rang Nat.": "11",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0664413N",
@@ -153,7 +166,7 @@
       "Moy.": "589"
     },
     {
-      "Rang Nat.": "11",
+      "Rang Nat.": "12",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1051847J",
@@ -166,7 +179,33 @@
       "Moy.": "589"
     },
     {
-      "Rang Nat.": "12",
+      "Rang Nat.": "13",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0898147X",
+      "Nom": "BRIERE ADRIEN",
+      "Club": "0893225",
+      "Ville": "NEUILLY SUR MARNE",
+      "S1": "591",
+      "S2": "588",
+      "S3": "587",
+      "Moy.": "588"
+    },
+    {
+      "Rang Nat.": "14",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0792737W",
+      "Nom": "MANGELLE MATEO",
+      "Club": "0221014",
+      "Ville": "DIJON",
+      "S1": "590",
+      "S2": "589",
+      "S3": "586",
+      "Moy.": "588"
+    },
+    {
+      "Rang Nat.": "15",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0633577W",
@@ -179,7 +218,7 @@
       "Moy.": "588"
     },
     {
-      "Rang Nat.": "13",
+      "Rang Nat.": "16",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0676902N",
@@ -192,7 +231,7 @@
       "Moy.": "588"
     },
     {
-      "Rang Nat.": "14",
+      "Rang Nat.": "17",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0723667V",
@@ -205,20 +244,20 @@
       "Moy.": "587"
     },
     {
-      "Rang Nat.": "15",
+      "Rang Nat.": "18",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0700287G",
-      "Nom": "BARAER QUENTIN",
-      "Club": "0335067",
-      "Ville": "RENNES CIE",
-      "S1": "589",
-      "S2": "588",
-      "S3": "585",
+      "Licence": "0957311F",
+      "Nom": "FLAUSSE VALENTIN",
+      "Club": "0437083",
+      "Ville": "ST AVERTIN",
+      "S1": "591",
+      "S2": "586",
+      "S3": "584",
       "Moy.": "587"
     },
     {
-      "Rang Nat.": "16",
+      "Rang Nat.": "19",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0647374T",
@@ -231,7 +270,7 @@
       "Moy.": "587"
     },
     {
-      "Rang Nat.": "17",
+      "Rang Nat.": "20",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0226290T",
@@ -244,7 +283,7 @@
       "Moy.": "587"
     },
     {
-      "Rang Nat.": "18",
+      "Rang Nat.": "21",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0897098G",
@@ -257,7 +296,7 @@
       "Moy.": "587"
     },
     {
-      "Rang Nat.": "19",
+      "Rang Nat.": "22",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0674643H",
@@ -270,20 +309,20 @@
       "Moy.": "587"
     },
     {
-      "Rang Nat.": "20",
+      "Rang Nat.": "23",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0792737W",
-      "Nom": "MANGELLE MATEO",
-      "Club": "0221014",
-      "Ville": "DIJON",
-      "S1": "590",
-      "S2": "586",
-      "S3": "584",
+      "Licence": "0710273L",
+      "Nom": "SARROSTE VICTOR",
+      "Club": "1016003",
+      "Ville": "RUELLE SUR TOUVRE",
+      "S1": "587",
+      "S2": "587",
+      "S3": "586",
       "Moy.": "586"
     },
     {
-      "Rang Nat.": "21",
+      "Rang Nat.": "24",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0819159R",
@@ -296,7 +335,20 @@
       "Moy.": "586"
     },
     {
-      "Rang Nat.": "22",
+      "Rang Nat.": "25",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0386487V",
+      "Nom": "MARTIN JULIEN",
+      "Club": "1134135",
+      "Ville": "PEROLS",
+      "S1": "587",
+      "S2": "586",
+      "S3": "585",
+      "Moy.": "586"
+    },
+    {
+      "Rang Nat.": "26",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0829284W",
@@ -309,7 +361,7 @@
       "Moy.": "585"
     },
     {
-      "Rang Nat.": "23",
+      "Rang Nat.": "27",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0938041K",
@@ -322,7 +374,20 @@
       "Moy.": "585"
     },
     {
-      "Rang Nat.": "24",
+      "Rang Nat.": "28",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0020321N",
+      "Nom": "PERRIER RANDY",
+      "Club": "1064162",
+      "Ville": "LAA-MONDRANS",
+      "S1": "588",
+      "S2": "586",
+      "S3": "582",
+      "Moy.": "585"
+    },
+    {
+      "Rang Nat.": "29",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1034930S",
@@ -335,7 +400,7 @@
       "Moy.": "585"
     },
     {
-      "Rang Nat.": "25",
+      "Rang Nat.": "30",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0875977Z",
@@ -348,20 +413,7 @@
       "Moy.": "585"
     },
     {
-      "Rang Nat.": "26",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0020321N",
-      "Nom": "PERRIER RANDY",
-      "Club": "1064162",
-      "Ville": "LAA-MONDRANS",
-      "S1": "588",
-      "S2": "586",
-      "S3": "580",
-      "Moy.": "584"
-    },
-    {
-      "Rang Nat.": "27",
+      "Rang Nat.": "31",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0605788R",
@@ -374,7 +426,7 @@
       "Moy.": "584"
     },
     {
-      "Rang Nat.": "28",
+      "Rang Nat.": "32",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0836828W",
@@ -387,7 +439,7 @@
       "Moy.": "584"
     },
     {
-      "Rang Nat.": "29",
+      "Rang Nat.": "33",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0613837P",
@@ -400,7 +452,7 @@
       "Moy.": "584"
     },
     {
-      "Rang Nat.": "30",
+      "Rang Nat.": "34",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1055382I",
@@ -413,20 +465,7 @@
       "Moy.": "584"
     },
     {
-      "Rang Nat.": "31",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0957311F",
-      "Nom": "FLAUSSE VALENTIN",
-      "Club": "0437083",
-      "Ville": "ST AVERTIN",
-      "S1": "586",
-      "S2": "584",
-      "S3": "584",
-      "Moy.": "584"
-    },
-    {
-      "Rang Nat.": "32",
+      "Rang Nat.": "35",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0910910V",
@@ -439,20 +478,20 @@
       "Moy.": "584"
     },
     {
-      "Rang Nat.": "33",
+      "Rang Nat.": "36",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0710273L",
-      "Nom": "SARROSTE VICTOR",
-      "Club": "1016003",
-      "Ville": "RUELLE SUR TOUVRE",
+      "Licence": "0814072L",
+      "Nom": "SAVREUX DIMITRI",
+      "Club": "0780304",
+      "Ville": "MOREUIL",
       "S1": "587",
-      "S2": "586",
-      "S3": "580",
+      "S2": "583",
+      "S3": "582",
       "Moy.": "584"
     },
     {
-      "Rang Nat.": "34",
+      "Rang Nat.": "37",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0631021T",
@@ -465,33 +504,7 @@
       "Moy.": "584"
     },
     {
-      "Rang Nat.": "35",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0412819S",
-      "Nom": "BRANCOURT CLEMENT",
-      "Club": "1040124",
-      "Ville": "DAX",
-      "S1": "584",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "584"
-    },
-    {
-      "Rang Nat.": "36",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0814072L",
-      "Nom": "SAVREUX DIMITRI",
-      "Club": "0780304",
-      "Ville": "MOREUIL",
-      "S1": "587",
-      "S2": "582",
-      "S3": "582",
-      "Moy.": "583"
-    },
-    {
-      "Rang Nat.": "37",
+      "Rang Nat.": "38",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0806215W",
@@ -501,19 +514,6 @@
       "S1": "585",
       "S2": "584",
       "S3": "582",
-      "Moy.": "583"
-    },
-    {
-      "Rang Nat.": "38",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0373447W",
-      "Nom": "LEROY JEAN-BAPTISTE",
-      "Club": "0760171",
-      "Ville": "COMPIEGNE",
-      "S1": "585",
-      "S2": "582",
-      "S3": "0",
       "Moy.": "583"
     },
     {
@@ -533,19 +533,6 @@
       "Rang Nat.": "40",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0008407N",
-      "Nom": "MENARD LUKE",
-      "Club": "1306038",
-      "Ville": "NICE AC",
-      "S1": "583",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "583"
-    },
-    {
-      "Rang Nat.": "41",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
       "Licence": "0879805K",
       "Nom": "DUFOUR CAMILLE",
       "Club": "0760171",
@@ -556,20 +543,20 @@
       "Moy.": "583"
     },
     {
-      "Rang Nat.": "42",
+      "Rang Nat.": "41",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0898147X",
-      "Nom": "BRIERE ADRIEN",
-      "Club": "0893225",
-      "Ville": "NEUILLY SUR MARNE",
-      "S1": "587",
-      "S2": "584",
-      "S3": "577",
+      "Licence": "0837141L",
+      "Nom": "MENORET MARTIAL",
+      "Club": "0894256",
+      "Ville": "CRETEIL",
+      "S1": "584",
+      "S2": "582",
+      "S3": "582",
       "Moy.": "582"
     },
     {
-      "Rang Nat.": "43",
+      "Rang Nat.": "42",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0739221B",
@@ -582,20 +569,7 @@
       "Moy.": "582"
     },
     {
-      "Rang Nat.": "44",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0837141L",
-      "Nom": "MENORET MARTIAL",
-      "Club": "0894256",
-      "Ville": "CRETEIL",
-      "S1": "584",
-      "S2": "582",
-      "S3": "581",
-      "Moy.": "582"
-    },
-    {
-      "Rang Nat.": "45",
+      "Rang Nat.": "43",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0718862X",
@@ -608,7 +582,7 @@
       "Moy.": "582"
     },
     {
-      "Rang Nat.": "46",
+      "Rang Nat.": "44",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0800746B",
@@ -621,7 +595,7 @@
       "Moy.": "582"
     },
     {
-      "Rang Nat.": "47",
+      "Rang Nat.": "45",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0635535Z",
@@ -631,6 +605,32 @@
       "S1": "585",
       "S2": "583",
       "S3": "578",
+      "Moy.": "582"
+    },
+    {
+      "Rang Nat.": "46",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0373447W",
+      "Nom": "LEROY JEAN-BAPTISTE",
+      "Club": "0760171",
+      "Ville": "COMPIEGNE",
+      "S1": "585",
+      "S2": "582",
+      "S3": "579",
+      "Moy.": "582"
+    },
+    {
+      "Rang Nat.": "47",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1017533P",
+      "Nom": "CASTELLANA ALEXIS",
+      "Club": "0174252",
+      "Ville": "BONNEVILLE-LA ROCHE SUR FORON",
+      "S1": "584",
+      "S2": "582",
+      "S3": "580",
       "Moy.": "582"
     },
     {
@@ -676,6 +676,32 @@
       "Rang Nat.": "51",
       "Rang Reg.": "",
       "Rang Dep.": "",
+      "Licence": "0891600F",
+      "Nom": "DOCQUOIS ANTONIN",
+      "Club": "1130043",
+      "Ville": "ST CHRISTOL LEZ ALES",
+      "S1": "585",
+      "S2": "580",
+      "S3": "580",
+      "Moy.": "581"
+    },
+    {
+      "Rang Nat.": "52",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0428374Z",
+      "Nom": "TARLIER CLEMENT",
+      "Club": "0322127",
+      "Ville": "SAINT BRIEUC",
+      "S1": "585",
+      "S2": "580",
+      "S3": "580",
+      "Moy.": "581"
+    },
+    {
+      "Rang Nat.": "53",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
       "Licence": "0766486M",
       "Nom": "JUVIGNY ARMAND",
       "Club": "0356118",
@@ -686,20 +712,46 @@
       "Moy.": "581"
     },
     {
-      "Rang Nat.": "52",
+      "Rang Nat.": "54",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0386487V",
-      "Nom": "MARTIN JULIEN",
-      "Club": "1134135",
-      "Ville": "PEROLS",
-      "S1": "586",
-      "S2": "579",
-      "S3": "578",
+      "Licence": "0722914B",
+      "Nom": "MARIE-ELISE MATTHIEU",
+      "Club": "0428055",
+      "Ville": "NOGENT LE ROI",
+      "S1": "584",
+      "S2": "581",
+      "S3": "580",
       "Moy.": "581"
     },
     {
-      "Rang Nat.": "53",
+      "Rang Nat.": "55",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0412819S",
+      "Nom": "BRANCOURT CLEMENT",
+      "Club": "1040124",
+      "Ville": "DAX",
+      "S1": "584",
+      "S2": "581",
+      "S3": "580",
+      "Moy.": "581"
+    },
+    {
+      "Rang Nat.": "56",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0448786L",
+      "Nom": "BALIQUE MATTHIEU",
+      "Club": "0760214",
+      "Ville": "ESTREES ST DENIS",
+      "S1": "583",
+      "S2": "582",
+      "S3": "580",
+      "Moy.": "581"
+    },
+    {
+      "Rang Nat.": "57",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0452705W",
@@ -712,20 +764,33 @@
       "Moy.": "581"
     },
     {
-      "Rang Nat.": "54",
+      "Rang Nat.": "58",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0448786L",
-      "Nom": "BALIQUE MATTHIEU",
-      "Club": "0760214",
-      "Ville": "ESTREES ST DENIS",
-      "S1": "582",
-      "S2": "580",
-      "S3": "0",
-      "Moy.": "581"
+      "Licence": "0639473E",
+      "Nom": "GUERIN MAXIME",
+      "Club": "0221014",
+      "Ville": "DIJON",
+      "S1": "585",
+      "S2": "579",
+      "S3": "578",
+      "Moy.": "580"
     },
     {
-      "Rang Nat.": "55",
+      "Rang Nat.": "59",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0008407N",
+      "Nom": "MENARD LUKE",
+      "Club": "1306038",
+      "Ville": "NICE AC",
+      "S1": "583",
+      "S2": "583",
+      "S3": "576",
+      "Moy.": "580"
+    },
+    {
+      "Rang Nat.": "60",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1026851Z",
@@ -738,7 +803,7 @@
       "Moy.": "580"
     },
     {
-      "Rang Nat.": "56",
+      "Rang Nat.": "61",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0658261B",
@@ -751,7 +816,7 @@
       "Moy.": "580"
     },
     {
-      "Rang Nat.": "57",
+      "Rang Nat.": "62",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0853318V",
@@ -764,20 +829,7 @@
       "Moy.": "580"
     },
     {
-      "Rang Nat.": "58",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "1017533P",
-      "Nom": "CASTELLANA ALEXIS",
-      "Club": "0174252",
-      "Ville": "BONNEVILLE-LA ROCHE SUR FORON",
-      "S1": "582",
-      "S2": "580",
-      "S3": "578",
-      "Moy.": "580"
-    },
-    {
-      "Rang Nat.": "59",
+      "Rang Nat.": "63",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0610861E",
@@ -790,7 +842,7 @@
       "Moy.": "580"
     },
     {
-      "Rang Nat.": "60",
+      "Rang Nat.": "64",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0748101D",
@@ -803,7 +855,20 @@
       "Moy.": "579"
     },
     {
-      "Rang Nat.": "61",
+      "Rang Nat.": "65",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0944873L",
+      "Nom": "CARPENTIER CORENTIN",
+      "Club": "0760157",
+      "Ville": "SENLIS",
+      "S1": "586",
+      "S2": "577",
+      "S3": "576",
+      "Moy.": "579"
+    },
+    {
+      "Rang Nat.": "66",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0832039R",
@@ -816,228 +881,7 @@
       "Moy.": "579"
     },
     {
-      "Rang Nat.": "62",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0891600F",
-      "Nom": "DOCQUOIS ANTONIN",
-      "Club": "1130043",
-      "Ville": "ST CHRISTOL LEZ ALES",
-      "S1": "580",
-      "S2": "580",
-      "S3": "579",
-      "Moy.": "579"
-    },
-    {
-      "Rang Nat.": "63",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0944873L",
-      "Nom": "CARPENTIER CORENTIN",
-      "Club": "0760157",
-      "Ville": "SENLIS",
-      "S1": "586",
-      "S2": "576",
-      "S3": "575",
-      "Moy.": "579"
-    },
-    {
-      "Rang Nat.": "64",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0950805J",
-      "Nom": "CALANDREAU JEAN BAPTISTE",
-      "Club": "0759101",
-      "Ville": "VILLENEUVE D'ASCQ",
-      "S1": "582",
-      "S2": "578",
-      "S3": "577",
-      "Moy.": "579"
-    },
-    {
-      "Rang Nat.": "65",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0890072V",
-      "Nom": "DENE AXEL",
-      "Club": "1313078",
-      "Ville": "MIRAMAS",
-      "S1": "581",
-      "S2": "578",
-      "S3": "578",
-      "Moy.": "579"
-    },
-    {
-      "Rang Nat.": "66",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0762727B",
-      "Nom": "ANCEL LOEIZ",
-      "Club": "1064170",
-      "Ville": "LESCAR",
-      "S1": "580",
-      "S2": "579",
-      "S3": "578",
-      "Moy.": "579"
-    },
-    {
       "Rang Nat.": "67",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0634946J",
-      "Nom": "BERNARD MATHIEU",
-      "Club": "1166191",
-      "Ville": "PERPIGNAN",
-      "S1": "580",
-      "S2": "579",
-      "S3": "578",
-      "Moy.": "579"
-    },
-    {
-      "Rang Nat.": "68",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0645128B",
-      "Nom": "OLIVIER ADRIEN",
-      "Club": "0760214",
-      "Ville": "ESTREES ST DENIS",
-      "S1": "579",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "579"
-    },
-    {
-      "Rang Nat.": "69",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0461679A",
-      "Nom": "COGNET ALEXANDRE",
-      "Club": "1087203",
-      "Ville": "LIMOGES-COUZEIX",
-      "S1": "580",
-      "S2": "579",
-      "S3": "575",
-      "Moy.": "578"
-    },
-    {
-      "Rang Nat.": "70",
-      "Rang Reg.": "1",
-      "Rang Dep.": "",
-      "Licence": "0460778W",
-      "Nom": "LEFEVRE CORENTIN",
-      "Club": "0610019",
-      "Ville": "ARCIS SUR AUBE",
-      "S1": "580",
-      "S2": "578",
-      "S3": "576",
-      "Moy.": "578"
-    },
-    {
-      "Rang Nat.": "71",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0742573V",
-      "Nom": "CARBONNEL ALEXANDRE",
-      "Club": "1313071",
-      "Ville": "PEYNIER",
-      "S1": "579",
-      "S2": "579",
-      "S3": "576",
-      "Moy.": "578"
-    },
-    {
-      "Rang Nat.": "72",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0839665E",
-      "Nom": "HENNINOT GUILLAUME",
-      "Club": "0895293",
-      "Ville": "SARCELLES",
-      "S1": "579",
-      "S2": "578",
-      "S3": "577",
-      "Moy.": "578"
-    },
-    {
-      "Rang Nat.": "73",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0392179G",
-      "Nom": "LALLEMANT JULIEN",
-      "Club": "0759101",
-      "Ville": "VILLENEUVE D'ASCQ",
-      "S1": "579",
-      "S2": "578",
-      "S3": "577",
-      "Moy.": "578"
-    },
-    {
-      "Rang Nat.": "74",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0743977W",
-      "Nom": "LE CLERCQ ALEXANDRE",
-      "Club": "0895292",
-      "Ville": "SAINT OUEN L'AUMONE",
-      "S1": "579",
-      "S2": "579",
-      "S3": "575",
-      "Moy.": "577"
-    },
-    {
-      "Rang Nat.": "75",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0590490M",
-      "Nom": "JANGNÄS PIERRE",
-      "Club": "0437083",
-      "Ville": "ST AVERTIN",
-      "S1": "579",
-      "S2": "576",
-      "S3": "0",
-      "Moy.": "577"
-    },
-    {
-      "Rang Nat.": "76",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0631467C",
-      "Nom": "NEVERS VINCENT",
-      "Club": "0780304",
-      "Ville": "MOREUIL",
-      "S1": "583",
-      "S2": "576",
-      "S3": "573",
-      "Moy.": "577"
-    },
-    {
-      "Rang Nat.": "77",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0442807M",
-      "Nom": "MOINE MAXENCE",
-      "Club": "0892193",
-      "Ville": "RUEIL MALMAISON STAR",
-      "S1": "583",
-      "S2": "575",
-      "S3": "574",
-      "Moy.": "577"
-    },
-    {
-      "Rang Nat.": "78",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0426402F",
-      "Nom": "PEYREAUD OLIVIER",
-      "Club": "1244031",
-      "Ville": "VALLET",
-      "S1": "583",
-      "S2": "574",
-      "S3": "574",
-      "Moy.": "577"
-    },
-    {
-      "Rang Nat.": "79",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0840854X",
@@ -1050,7 +894,254 @@
       "Moy.": "579"
     },
     {
+      "Rang Nat.": "68",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0026036A",
+      "Nom": "BOURGEOIS AYMERIC",
+      "Club": "0759129",
+      "Ville": "VALENCIENNES",
+      "S1": "583",
+      "S2": "580",
+      "S3": "575",
+      "Moy.": "579"
+    },
+    {
+      "Rang Nat.": "69",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0950805J",
+      "Nom": "CALANDREAU JEAN BAPTISTE",
+      "Club": "0759101",
+      "Ville": "VILLENEUVE D'ASCQ",
+      "S1": "582",
+      "S2": "578",
+      "S3": "577",
+      "Moy.": "579"
+    },
+    {
+      "Rang Nat.": "70",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0890072V",
+      "Nom": "DENE AXEL",
+      "Club": "1313078",
+      "Ville": "MIRAMAS",
+      "S1": "581",
+      "S2": "578",
+      "S3": "578",
+      "Moy.": "579"
+    },
+    {
+      "Rang Nat.": "71",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0762727B",
+      "Nom": "ANCEL LOEIZ",
+      "Club": "1064170",
+      "Ville": "LESCAR",
+      "S1": "580",
+      "S2": "579",
+      "S3": "578",
+      "Moy.": "579"
+    },
+    {
+      "Rang Nat.": "72",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0634946J",
+      "Nom": "BERNARD MATHIEU",
+      "Club": "1166191",
+      "Ville": "PERPIGNAN",
+      "S1": "580",
+      "S2": "579",
+      "S3": "578",
+      "Moy.": "579"
+    },
+    {
+      "Rang Nat.": "73",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0645128B",
+      "Nom": "OLIVIER ADRIEN",
+      "Club": "0760214",
+      "Ville": "ESTREES ST DENIS",
+      "S1": "579",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "579"
+    },
+    {
+      "Rang Nat.": "74",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0461679A",
+      "Nom": "COGNET ALEXANDRE",
+      "Club": "1087203",
+      "Ville": "LIMOGES-COUZEIX",
+      "S1": "580",
+      "S2": "579",
+      "S3": "575",
+      "Moy.": "578"
+    },
+    {
+      "Rang Nat.": "75",
+      "Rang Reg.": "1",
+      "Rang Dep.": "",
+      "Licence": "0460778W",
+      "Nom": "LEFEVRE CORENTIN",
+      "Club": "0610019",
+      "Ville": "ARCIS SUR AUBE",
+      "S1": "580",
+      "S2": "578",
+      "S3": "576",
+      "Moy.": "578"
+    },
+    {
+      "Rang Nat.": "76",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0742573V",
+      "Nom": "CARBONNEL ALEXANDRE",
+      "Club": "1313071",
+      "Ville": "PEYNIER",
+      "S1": "579",
+      "S2": "579",
+      "S3": "576",
+      "Moy.": "578"
+    },
+    {
+      "Rang Nat.": "77",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0839665E",
+      "Nom": "HENNINOT GUILLAUME",
+      "Club": "0895293",
+      "Ville": "SARCELLES",
+      "S1": "579",
+      "S2": "578",
+      "S3": "577",
+      "Moy.": "578"
+    },
+    {
+      "Rang Nat.": "78",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0392179G",
+      "Nom": "LALLEMANT JULIEN",
+      "Club": "0759101",
+      "Ville": "VILLENEUVE D'ASCQ",
+      "S1": "579",
+      "S2": "578",
+      "S3": "577",
+      "Moy.": "578"
+    },
+    {
+      "Rang Nat.": "79",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0442807M",
+      "Nom": "MOINE MAXENCE",
+      "Club": "0892193",
+      "Ville": "RUEIL MALMAISON STAR",
+      "S1": "583",
+      "S2": "575",
+      "S3": "575",
+      "Moy.": "577"
+    },
+    {
       "Rang Nat.": "80",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0019947G",
+      "Nom": "LAPORTE SYLVAIN",
+      "Club": "0174246",
+      "Ville": "SEYNOD",
+      "S1": "580",
+      "S2": "578",
+      "S3": "575",
+      "Moy.": "577"
+    },
+    {
+      "Rang Nat.": "81",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0743977W",
+      "Nom": "LE CLERCQ ALEXANDRE",
+      "Club": "0895292",
+      "Ville": "SAINT OUEN L'AUMONE",
+      "S1": "579",
+      "S2": "579",
+      "S3": "575",
+      "Moy.": "577"
+    },
+    {
+      "Rang Nat.": "82",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0889942D",
+      "Nom": "CLEMENCEAU MATHIEU",
+      "Club": "0126059",
+      "Ville": "CHARPEY",
+      "S1": "579",
+      "S2": "578",
+      "S3": "576",
+      "Moy.": "577"
+    },
+    {
+      "Rang Nat.": "83",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0590490M",
+      "Nom": "JANGNÄS PIERRE",
+      "Club": "0437083",
+      "Ville": "ST AVERTIN",
+      "S1": "579",
+      "S2": "576",
+      "S3": "0",
+      "Moy.": "577"
+    },
+    {
+      "Rang Nat.": "84",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0592321C",
+      "Nom": "LEFEUVRE CAMILLE",
+      "Club": "0335067",
+      "Ville": "RENNES CIE",
+      "S1": "579",
+      "S2": "576",
+      "S3": "0",
+      "Moy.": "577"
+    },
+    {
+      "Rang Nat.": "85",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0631467C",
+      "Nom": "NEVERS VINCENT",
+      "Club": "0780304",
+      "Ville": "MOREUIL",
+      "S1": "583",
+      "S2": "576",
+      "S3": "573",
+      "Moy.": "577"
+    },
+    {
+      "Rang Nat.": "86",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0426402F",
+      "Nom": "PEYREAUD OLIVIER",
+      "Club": "1244031",
+      "Ville": "VALLET",
+      "S1": "583",
+      "S2": "574",
+      "S3": "574",
+      "Moy.": "577"
+    },
+    {
+      "Rang Nat.": "87",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0800114P",
@@ -1063,7 +1154,7 @@
       "Moy.": "577"
     },
     {
-      "Rang Nat.": "81",
+      "Rang Nat.": "88",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0436273K",
@@ -1076,7 +1167,7 @@
       "Moy.": "577"
     },
     {
-      "Rang Nat.": "82",
+      "Rang Nat.": "89",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0750851T",
@@ -1089,7 +1180,7 @@
       "Moy.": "577"
     },
     {
-      "Rang Nat.": "83",
+      "Rang Nat.": "90",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0646556D",
@@ -1102,7 +1193,7 @@
       "Moy.": "576"
     },
     {
-      "Rang Nat.": "84",
+      "Rang Nat.": "91",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0350886Y",
@@ -1115,7 +1206,7 @@
       "Moy.": "576"
     },
     {
-      "Rang Nat.": "85",
+      "Rang Nat.": "92",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0822564S",
@@ -1128,7 +1219,7 @@
       "Moy.": "576"
     },
     {
-      "Rang Nat.": "86",
+      "Rang Nat.": "93",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0776116E",
@@ -1141,20 +1232,7 @@
       "Moy.": "576"
     },
     {
-      "Rang Nat.": "87",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0026036A",
-      "Nom": "BOURGEOIS AYMERIC",
-      "Club": "0759129",
-      "Ville": "VALENCIENNES",
-      "S1": "580",
-      "S2": "575",
-      "S3": "574",
-      "Moy.": "576"
-    },
-    {
-      "Rang Nat.": "88",
+      "Rang Nat.": "94",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0024688K",
@@ -1167,7 +1245,7 @@
       "Moy.": "576"
     },
     {
-      "Rang Nat.": "89",
+      "Rang Nat.": "95",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0919625T",
@@ -1180,7 +1258,7 @@
       "Moy.": "576"
     },
     {
-      "Rang Nat.": "90",
+      "Rang Nat.": "96",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0039383H",
@@ -1193,33 +1271,7 @@
       "Moy.": "576"
     },
     {
-      "Rang Nat.": "91",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0428374Z",
-      "Nom": "TARLIER CLEMENT",
-      "Club": "0322127",
-      "Ville": "SAINT BRIEUC",
-      "S1": "580",
-      "S2": "576",
-      "S3": "571",
-      "Moy.": "575"
-    },
-    {
-      "Rang Nat.": "92",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0019947G",
-      "Nom": "LAPORTE SYLVAIN",
-      "Club": "0174246",
-      "Ville": "SEYNOD",
-      "S1": "580",
-      "S2": "575",
-      "S3": "572",
-      "Moy.": "575"
-    },
-    {
-      "Rang Nat.": "93",
+      "Rang Nat.": "97",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0026111G",
@@ -1232,7 +1284,7 @@
       "Moy.": "575"
     },
     {
-      "Rang Nat.": "94",
+      "Rang Nat.": "98",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0386605Y",
@@ -1245,20 +1297,7 @@
       "Moy.": "575"
     },
     {
-      "Rang Nat.": "95",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0722914B",
-      "Nom": "MARIE-ELISE MATTHIEU",
-      "Club": "0428055",
-      "Ville": "NOGENT LE ROI",
-      "S1": "581",
-      "S2": "573",
-      "S3": "572",
-      "Moy.": "575"
-    },
-    {
-      "Rang Nat.": "96",
+      "Rang Nat.": "99",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0918625F",
@@ -1271,20 +1310,20 @@
       "Moy.": "575"
     },
     {
-      "Rang Nat.": "97",
+      "Rang Nat.": "100",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0889942D",
-      "Nom": "CLEMENCEAU MATHIEU",
-      "Club": "0126059",
-      "Ville": "CHARPEY",
-      "S1": "579",
+      "Licence": "0774890X",
+      "Nom": "GODEL ALEXANDRE",
+      "Club": "0142132",
+      "Ville": "ROANNE",
+      "S1": "577",
       "S2": "576",
-      "S3": "570",
+      "S3": "572",
       "Moy.": "575"
     },
     {
-      "Rang Nat.": "98",
+      "Rang Nat.": "101",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0627432S",
@@ -1297,20 +1336,7 @@
       "Moy.": "575"
     },
     {
-      "Rang Nat.": "99",
-      "Rang Reg.": "2",
-      "Rang Dep.": "",
-      "Licence": "0686361V",
-      "Nom": "REITHLER JEAN-FRANCOIS",
-      "Club": "0668179",
-      "Ville": "COLMAR",
-      "S1": "575",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "575"
-    },
-    {
-      "Rang Nat.": "100",
+      "Rang Nat.": "102",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1077892C",
@@ -1323,7 +1349,33 @@
       "Moy.": "575"
     },
     {
-      "Rang Nat.": "101",
+      "Rang Nat.": "103",
+      "Rang Reg.": "2",
+      "Rang Dep.": "",
+      "Licence": "0686361V",
+      "Nom": "REITHLER JEAN-FRANCOIS",
+      "Club": "0668179",
+      "Ville": "COLMAR",
+      "S1": "575",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "575"
+    },
+    {
+      "Rang Nat.": "104",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0779729G",
+      "Nom": "LE BARS ANTOINE",
+      "Club": "0335065",
+      "Ville": "DOMLOUP",
+      "S1": "581",
+      "S2": "573",
+      "S3": "570",
+      "Moy.": "574"
+    },
+    {
+      "Rang Nat.": "105",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0432733M",
@@ -1336,7 +1388,46 @@
       "Moy.": "574"
     },
     {
-      "Rang Nat.": "102",
+      "Rang Nat.": "106",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0661949K",
+      "Nom": "ANDRIANARISON CAMILLE",
+      "Club": "0270074",
+      "Ville": "MARNAY",
+      "S1": "577",
+      "S2": "572",
+      "S3": "0",
+      "Moy.": "574"
+    },
+    {
+      "Rang Nat.": "107",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0718957A",
+      "Nom": "COLLE STEVEN",
+      "Club": "0270074",
+      "Ville": "MARNAY",
+      "S1": "583",
+      "S2": "571",
+      "S3": "569",
+      "Moy.": "574"
+    },
+    {
+      "Rang Nat.": "108",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0618260X",
+      "Nom": "CARNIS VICTOR",
+      "Club": "0428027",
+      "Ville": "VOVES",
+      "S1": "577",
+      "S2": "575",
+      "S3": "571",
+      "Moy.": "574"
+    },
+    {
+      "Rang Nat.": "109",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0740648C",
@@ -1349,7 +1440,7 @@
       "Moy.": "574"
     },
     {
-      "Rang Nat.": "103",
+      "Rang Nat.": "110",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0969264Y",
@@ -1362,7 +1453,7 @@
       "Moy.": "574"
     },
     {
-      "Rang Nat.": "104",
+      "Rang Nat.": "111",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0977397N",
@@ -1375,7 +1466,7 @@
       "Moy.": "574"
     },
     {
-      "Rang Nat.": "105",
+      "Rang Nat.": "112",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0896091M",
@@ -1388,7 +1479,7 @@
       "Moy.": "574"
     },
     {
-      "Rang Nat.": "106",
+      "Rang Nat.": "113",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0840020R",
@@ -1401,7 +1492,7 @@
       "Moy.": "574"
     },
     {
-      "Rang Nat.": "107",
+      "Rang Nat.": "114",
       "Rang Reg.": "3",
       "Rang Dep.": "",
       "Licence": "0604503U",
@@ -1409,25 +1500,25 @@
       "Club": "0667147",
       "Ville": "OBERNAI",
       "S1": "574",
-      "S2": "0",
+      "S2": "574",
       "S3": "0",
       "Moy.": "574"
     },
     {
-      "Rang Nat.": "108",
+      "Rang Nat.": "115",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0718957A",
-      "Nom": "COLLE STEVEN",
-      "Club": "0270074",
-      "Ville": "MARNAY",
-      "S1": "583",
-      "S2": "571",
-      "S3": "567",
+      "Licence": "0398565Y",
+      "Nom": "DELORAINE AURELIEN",
+      "Club": "0335067",
+      "Ville": "RENNES CIE",
+      "S1": "578",
+      "S2": "572",
+      "S3": "571",
       "Moy.": "573"
     },
     {
-      "Rang Nat.": "109",
+      "Rang Nat.": "116",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1005555X",
@@ -1440,20 +1531,7 @@
       "Moy.": "573"
     },
     {
-      "Rang Nat.": "110",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0774890X",
-      "Nom": "GODEL ALEXANDRE",
-      "Club": "0142132",
-      "Ville": "ROANNE",
-      "S1": "577",
-      "S2": "572",
-      "S3": "572",
-      "Moy.": "573"
-    },
-    {
-      "Rang Nat.": "111",
+      "Rang Nat.": "117",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0640827B",
@@ -1466,7 +1544,7 @@
       "Moy.": "573"
     },
     {
-      "Rang Nat.": "112",
+      "Rang Nat.": "118",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1073415X",
@@ -1479,7 +1557,7 @@
       "Moy.": "573"
     },
     {
-      "Rang Nat.": "113",
+      "Rang Nat.": "119",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0722919G",
@@ -1492,7 +1570,7 @@
       "Moy.": "573"
     },
     {
-      "Rang Nat.": "114",
+      "Rang Nat.": "120",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1027465P",
@@ -1505,20 +1583,7 @@
       "Moy.": "573"
     },
     {
-      "Rang Nat.": "115",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0788491F",
-      "Nom": "PAUMIER CHARLY",
-      "Club": "0239052",
-      "Ville": "LONS LE SAUNIER",
-      "S1": "577",
-      "S2": "569",
-      "S3": "0",
-      "Moy.": "573"
-    },
-    {
-      "Rang Nat.": "116",
+      "Rang Nat.": "121",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0770410C",
@@ -1531,7 +1596,7 @@
       "Moy.": "573"
     },
     {
-      "Rang Nat.": "117",
+      "Rang Nat.": "122",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0726498X",
@@ -1544,20 +1609,7 @@
       "Moy.": "573"
     },
     {
-      "Rang Nat.": "118",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0398565Y",
-      "Nom": "DELORAINE AURELIEN",
-      "Club": "0335067",
-      "Ville": "RENNES CIE",
-      "S1": "578",
-      "S2": "572",
-      "S3": "568",
-      "Moy.": "572"
-    },
-    {
-      "Rang Nat.": "119",
+      "Rang Nat.": "123",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0704571N",
@@ -1570,7 +1622,7 @@
       "Moy.": "572"
     },
     {
-      "Rang Nat.": "120",
+      "Rang Nat.": "124",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0965186R",
@@ -1583,7 +1635,7 @@
       "Moy.": "572"
     },
     {
-      "Rang Nat.": "121",
+      "Rang Nat.": "125",
       "Rang Reg.": "4",
       "Rang Dep.": "",
       "Licence": "1014368W",
@@ -1596,7 +1648,7 @@
       "Moy.": "572"
     },
     {
-      "Rang Nat.": "122",
+      "Rang Nat.": "126",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0062750G",
@@ -1609,7 +1661,7 @@
       "Moy.": "572"
     },
     {
-      "Rang Nat.": "123",
+      "Rang Nat.": "127",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0457869J",
@@ -1622,7 +1674,7 @@
       "Moy.": "572"
     },
     {
-      "Rang Nat.": "124",
+      "Rang Nat.": "128",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0624000L",
@@ -1635,7 +1687,7 @@
       "Moy.": "572"
     },
     {
-      "Rang Nat.": "125",
+      "Rang Nat.": "129",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0607315A",
@@ -1648,7 +1700,7 @@
       "Moy.": "572"
     },
     {
-      "Rang Nat.": "126",
+      "Rang Nat.": "130",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0931858P",
@@ -1661,7 +1713,7 @@
       "Moy.": "572"
     },
     {
-      "Rang Nat.": "127",
+      "Rang Nat.": "131",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0849622C",
@@ -1674,7 +1726,7 @@
       "Moy.": "572"
     },
     {
-      "Rang Nat.": "128",
+      "Rang Nat.": "132",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0037222J",
@@ -1687,20 +1739,7 @@
       "Moy.": "572"
     },
     {
-      "Rang Nat.": "129",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0661949K",
-      "Nom": "ANDRIANARISON CAMILLE",
-      "Club": "0270074",
-      "Ville": "MARNAY",
-      "S1": "572",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "572"
-    },
-    {
-      "Rang Nat.": "130",
+      "Rang Nat.": "133",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0423074N",
@@ -1713,20 +1752,20 @@
       "Moy.": "571"
     },
     {
-      "Rang Nat.": "131",
+      "Rang Nat.": "134",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0618260X",
-      "Nom": "CARNIS VICTOR",
-      "Club": "0428027",
-      "Ville": "VOVES",
-      "S1": "575",
-      "S2": "571",
+      "Licence": "0788491F",
+      "Nom": "PAUMIER CHARLY",
+      "Club": "0239052",
+      "Ville": "LONS LE SAUNIER",
+      "S1": "577",
+      "S2": "569",
       "S3": "569",
       "Moy.": "571"
     },
     {
-      "Rang Nat.": "132",
+      "Rang Nat.": "135",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0936859A",
@@ -1739,7 +1778,7 @@
       "Moy.": "571"
     },
     {
-      "Rang Nat.": "133",
+      "Rang Nat.": "136",
       "Rang Reg.": "5",
       "Rang Dep.": "",
       "Licence": "0621979P",
@@ -1752,7 +1791,7 @@
       "Moy.": "571"
     },
     {
-      "Rang Nat.": "134",
+      "Rang Nat.": "137",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0460099H",
@@ -1765,7 +1804,7 @@
       "Moy.": "571"
     },
     {
-      "Rang Nat.": "135",
+      "Rang Nat.": "138",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0792111R",
@@ -1778,7 +1817,7 @@
       "Moy.": "571"
     },
     {
-      "Rang Nat.": "136",
+      "Rang Nat.": "139",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0457728F",
@@ -1791,7 +1830,7 @@
       "Moy.": "571"
     },
     {
-      "Rang Nat.": "137",
+      "Rang Nat.": "140",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0762526H",
@@ -1804,7 +1843,7 @@
       "Moy.": "571"
     },
     {
-      "Rang Nat.": "138",
+      "Rang Nat.": "141",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0401143A",
@@ -1817,7 +1856,7 @@
       "Moy.": "570"
     },
     {
-      "Rang Nat.": "139",
+      "Rang Nat.": "142",
       "Rang Reg.": "6",
       "Rang Dep.": "",
       "Licence": "0646905H",
@@ -1830,7 +1869,7 @@
       "Moy.": "570"
     },
     {
-      "Rang Nat.": "140",
+      "Rang Nat.": "143",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0603514U",
@@ -1843,20 +1882,20 @@
       "Moy.": "570"
     },
     {
-      "Rang Nat.": "141",
+      "Rang Nat.": "144",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0838395Z",
-      "Nom": "IGNATE VINCENT",
-      "Club": "0702073",
-      "Ville": "VILLENEUVE ST GERMAIN",
-      "S1": "575",
-      "S2": "566",
-      "S3": "0",
+      "Licence": "0763267N",
+      "Nom": "LEMARCHAND ROMAIN",
+      "Club": "0760224",
+      "Ville": "NANTEUIL LE HAUDOUIN",
+      "S1": "572",
+      "S2": "570",
+      "S3": "570",
       "Moy.": "570"
     },
     {
-      "Rang Nat.": "142",
+      "Rang Nat.": "145",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0674640E",
@@ -1869,20 +1908,7 @@
       "Moy.": "570"
     },
     {
-      "Rang Nat.": "143",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0620809T",
-      "Nom": "ALLEBOURG CHRISTOPHE",
-      "Club": "0271081",
-      "Ville": "PARAY LEMONIAL",
-      "S1": "571",
-      "S2": "571",
-      "S3": "569",
-      "Moy.": "570"
-    },
-    {
-      "Rang Nat.": "144",
+      "Rang Nat.": "146",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0692907K",
@@ -1895,7 +1921,20 @@
       "Moy.": "570"
     },
     {
-      "Rang Nat.": "145",
+      "Rang Nat.": "147",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0620809T",
+      "Nom": "ALLEBOURG CHRISTOPHE",
+      "Club": "0271081",
+      "Ville": "PARAY LEMONIAL",
+      "S1": "571",
+      "S2": "571",
+      "S3": "569",
+      "Moy.": "570"
+    },
+    {
+      "Rang Nat.": "148",
       "Rang Reg.": "7",
       "Rang Dep.": "",
       "Licence": "0426849S",
@@ -1908,7 +1947,7 @@
       "Moy.": "570"
     },
     {
-      "Rang Nat.": "146",
+      "Rang Nat.": "149",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1024795X",
@@ -1921,7 +1960,7 @@
       "Moy.": "570"
     },
     {
-      "Rang Nat.": "147",
+      "Rang Nat.": "150",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0607378U",
@@ -1934,33 +1973,7 @@
       "Moy.": "570"
     },
     {
-      "Rang Nat.": "148",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0763267N",
-      "Nom": "LEMARCHAND ROMAIN",
-      "Club": "0760224",
-      "Ville": "NANTEUIL LE HAUDOUIN",
-      "S1": "572",
-      "S2": "570",
-      "S3": "568",
-      "Moy.": "570"
-    },
-    {
-      "Rang Nat.": "149",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0913598S",
-      "Nom": "FROGER JEREMY",
-      "Club": "0428027",
-      "Ville": "VOVES",
-      "S1": "571",
-      "S2": "569",
-      "S3": "0",
-      "Moy.": "570"
-    },
-    {
-      "Rang Nat.": "150",
+      "Rang Nat.": "151",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0848112L",
@@ -1973,7 +1986,20 @@
       "Moy.": "570"
     },
     {
-      "Rang Nat.": "151",
+      "Rang Nat.": "152",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0946825H",
+      "Nom": "BRUYERE THEO",
+      "Club": "0142122",
+      "Ville": "TERRENOIRE",
+      "S1": "576",
+      "S2": "568",
+      "S3": "565",
+      "Moy.": "569"
+    },
+    {
+      "Rang Nat.": "153",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0863007B",
@@ -1986,7 +2012,7 @@
       "Moy.": "569"
     },
     {
-      "Rang Nat.": "152",
+      "Rang Nat.": "154",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0912272A",
@@ -1999,7 +2025,7 @@
       "Moy.": "569"
     },
     {
-      "Rang Nat.": "153",
+      "Rang Nat.": "155",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0872801X",
@@ -2012,7 +2038,7 @@
       "Moy.": "569"
     },
     {
-      "Rang Nat.": "154",
+      "Rang Nat.": "156",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0039513Z",
@@ -2025,7 +2051,7 @@
       "Moy.": "569"
     },
     {
-      "Rang Nat.": "155",
+      "Rang Nat.": "157",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1065643Z",
@@ -2038,7 +2064,20 @@
       "Moy.": "569"
     },
     {
-      "Rang Nat.": "156",
+      "Rang Nat.": "158",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0435433X",
+      "Nom": "JUBE BENJAMIN",
+      "Club": "1244036",
+      "Ville": "LA TURBALLE",
+      "S1": "570",
+      "S2": "570",
+      "S3": "569",
+      "Moy.": "569"
+    },
+    {
+      "Rang Nat.": "159",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0061770S",
@@ -2051,7 +2090,20 @@
       "Moy.": "569"
     },
     {
-      "Rang Nat.": "157",
+      "Rang Nat.": "160",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0608168C",
+      "Nom": "ANEST ANTOINE",
+      "Club": "0335067",
+      "Ville": "RENNES CIE",
+      "S1": "570",
+      "S2": "570",
+      "S3": "569",
+      "Moy.": "569"
+    },
+    {
+      "Rang Nat.": "161",
       "Rang Reg.": "8",
       "Rang Dep.": "",
       "Licence": "1030855Z",
@@ -2064,7 +2116,7 @@
       "Moy.": "569"
     },
     {
-      "Rang Nat.": "158",
+      "Rang Nat.": "162",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0861371Y",
@@ -2077,7 +2129,7 @@
       "Moy.": "569"
     },
     {
-      "Rang Nat.": "159",
+      "Rang Nat.": "163",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0023513H",
@@ -2090,7 +2142,20 @@
       "Moy.": "569"
     },
     {
-      "Rang Nat.": "160",
+      "Rang Nat.": "164",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0952953U",
+      "Nom": "MKIRI SOFIANE",
+      "Club": "0163168",
+      "Ville": "ST BEAUZIRE",
+      "S1": "574",
+      "S2": "567",
+      "S3": "566",
+      "Moy.": "569"
+    },
+    {
+      "Rang Nat.": "165",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0850835W",
@@ -2103,20 +2168,20 @@
       "Moy.": "569"
     },
     {
-      "Rang Nat.": "161",
+      "Rang Nat.": "166",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0435433X",
-      "Nom": "JUBE BENJAMIN",
-      "Club": "1244036",
-      "Ville": "LA TURBALLE",
+      "Licence": "0867103D",
+      "Nom": "SECEMBER HUGO",
+      "Club": "0762297",
+      "Ville": "WINGLES",
       "S1": "570",
-      "S2": "569",
-      "S3": "568",
+      "S2": "570",
+      "S3": "567",
       "Moy.": "569"
     },
     {
-      "Rang Nat.": "162",
+      "Rang Nat.": "167",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1054711N",
@@ -2129,7 +2194,7 @@
       "Moy.": "569"
     },
     {
-      "Rang Nat.": "163",
+      "Rang Nat.": "168",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0808065G",
@@ -2142,20 +2207,7 @@
       "Moy.": "569"
     },
     {
-      "Rang Nat.": "164",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0981537N",
-      "Nom": "BOULANGER GAUTHIER",
-      "Club": "0927031",
-      "Ville": "LES ANDELYS",
-      "S1": "569",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "569"
-    },
-    {
-      "Rang Nat.": "165",
+      "Rang Nat.": "169",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0693812U",
@@ -2168,7 +2220,20 @@
       "Moy.": "569"
     },
     {
-      "Rang Nat.": "166",
+      "Rang Nat.": "170",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0981537N",
+      "Nom": "BOULANGER GAUTHIER",
+      "Club": "0927031",
+      "Ville": "LES ANDELYS",
+      "S1": "569",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "569"
+    },
+    {
+      "Rang Nat.": "171",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0748792E",
@@ -2181,7 +2246,33 @@
       "Moy.": "568"
     },
     {
-      "Rang Nat.": "167",
+      "Rang Nat.": "172",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0838395Z",
+      "Nom": "IGNATE VINCENT",
+      "Club": "0702073",
+      "Ville": "VILLENEUVE ST GERMAIN",
+      "S1": "575",
+      "S2": "566",
+      "S3": "565",
+      "Moy.": "568"
+    },
+    {
+      "Rang Nat.": "173",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0639686L",
+      "Nom": "RIVIERE ALEXANDRE",
+      "Club": "0289126",
+      "Ville": "LES ARCHERS MALAYSIENS",
+      "S1": "573",
+      "S2": "567",
+      "S3": "566",
+      "Moy.": "568"
+    },
+    {
+      "Rang Nat.": "174",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0628652T",
@@ -2194,7 +2285,7 @@
       "Moy.": "568"
     },
     {
-      "Rang Nat.": "168",
+      "Rang Nat.": "175",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0810390J",
@@ -2207,20 +2298,7 @@
       "Moy.": "568"
     },
     {
-      "Rang Nat.": "169",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0884607E",
-      "Nom": "DESCHAMPS TOM",
-      "Club": "0927038",
-      "Ville": "PONT AUDEMER",
-      "S1": "572",
-      "S2": "565",
-      "S3": "0",
-      "Moy.": "568"
-    },
-    {
-      "Rang Nat.": "170",
+      "Rang Nat.": "176",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0986014E",
@@ -2233,7 +2311,7 @@
       "Moy.": "568"
     },
     {
-      "Rang Nat.": "171",
+      "Rang Nat.": "177",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0670322L",
@@ -2246,7 +2324,7 @@
       "Moy.": "568"
     },
     {
-      "Rang Nat.": "172",
+      "Rang Nat.": "178",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0741944L",
@@ -2259,7 +2337,33 @@
       "Moy.": "568"
     },
     {
-      "Rang Nat.": "173",
+      "Rang Nat.": "179",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0813024X",
+      "Nom": "LE GOURRIEREC JOHAN",
+      "Club": "0356111",
+      "Ville": "QUEVEN",
+      "S1": "575",
+      "S2": "569",
+      "S3": "561",
+      "Moy.": "568"
+    },
+    {
+      "Rang Nat.": "180",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0913598S",
+      "Nom": "FROGER JEREMY",
+      "Club": "0428027",
+      "Ville": "VOVES",
+      "S1": "571",
+      "S2": "569",
+      "S3": "565",
+      "Moy.": "568"
+    },
+    {
+      "Rang Nat.": "181",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0752744A",
@@ -2272,7 +2376,7 @@
       "Moy.": "568"
     },
     {
-      "Rang Nat.": "174",
+      "Rang Nat.": "182",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0054712V",
@@ -2285,7 +2389,7 @@
       "Moy.": "568"
     },
     {
-      "Rang Nat.": "175",
+      "Rang Nat.": "183",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0839754B",
@@ -2298,7 +2402,7 @@
       "Moy.": "568"
     },
     {
-      "Rang Nat.": "176",
+      "Rang Nat.": "184",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0815900Y",
@@ -2311,20 +2415,20 @@
       "Moy.": "568"
     },
     {
-      "Rang Nat.": "177",
+      "Rang Nat.": "185",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0608168C",
-      "Nom": "ANEST ANTOINE",
-      "Club": "0335067",
-      "Ville": "RENNES CIE",
-      "S1": "570",
-      "S2": "569",
-      "S3": "565",
+      "Licence": "0615279G",
+      "Nom": "LE CALLOCH STEVEN",
+      "Club": "0329030",
+      "Ville": "LOGONNA-DAOULAS",
+      "S1": "571",
+      "S2": "567",
+      "S3": "566",
       "Moy.": "568"
     },
     {
-      "Rang Nat.": "178",
+      "Rang Nat.": "186",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0964849Z",
@@ -2337,20 +2441,7 @@
       "Moy.": "568"
     },
     {
-      "Rang Nat.": "179",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0748734S",
-      "Nom": "CALVET JULIEN",
-      "Club": "0877072",
-      "Ville": "BRIE COMTE ROBERT",
-      "S1": "568",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "568"
-    },
-    {
-      "Rang Nat.": "180",
+      "Rang Nat.": "187",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0628066F",
@@ -2363,7 +2454,7 @@
       "Moy.": "567"
     },
     {
-      "Rang Nat.": "181",
+      "Rang Nat.": "188",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0652251U",
@@ -2376,7 +2467,7 @@
       "Moy.": "567"
     },
     {
-      "Rang Nat.": "182",
+      "Rang Nat.": "189",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0830518M",
@@ -2389,7 +2480,7 @@
       "Moy.": "567"
     },
     {
-      "Rang Nat.": "183",
+      "Rang Nat.": "190",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0698222M",
@@ -2402,7 +2493,7 @@
       "Moy.": "567"
     },
     {
-      "Rang Nat.": "184",
+      "Rang Nat.": "191",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0893524X",
@@ -2415,20 +2506,7 @@
       "Moy.": "567"
     },
     {
-      "Rang Nat.": "185",
-      "Rang Reg.": "10",
-      "Rang Dep.": "",
-      "Licence": "0929921J",
-      "Nom": "BRETON VALENTIN",
-      "Club": "0610016",
-      "Ville": "VAUCHONVILLIERS",
-      "S1": "568",
-      "S2": "567",
-      "S3": "567",
-      "Moy.": "567"
-    },
-    {
-      "Rang Nat.": "186",
+      "Rang Nat.": "192",
       "Rang Reg.": "9",
       "Rang Dep.": "",
       "Licence": "0646578C",
@@ -2441,7 +2519,20 @@
       "Moy.": "567"
     },
     {
-      "Rang Nat.": "187",
+      "Rang Nat.": "193",
+      "Rang Reg.": "10",
+      "Rang Dep.": "",
+      "Licence": "0929921J",
+      "Nom": "BRETON VALENTIN",
+      "Club": "0610016",
+      "Ville": "VAUCHONVILLIERS",
+      "S1": "568",
+      "S2": "567",
+      "S3": "567",
+      "Moy.": "567"
+    },
+    {
+      "Rang Nat.": "194",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0445028B",
@@ -2454,7 +2545,20 @@
       "Moy.": "567"
     },
     {
-      "Rang Nat.": "188",
+      "Rang Nat.": "195",
+      "Rang Reg.": "11",
+      "Rang Dep.": "1",
+      "Licence": "0947594U",
+      "Nom": "MICHELOT THIBAUT",
+      "Club": "0657105",
+      "Ville": "MARLY POURNOY",
+      "S1": "570",
+      "S2": "567",
+      "S3": "564",
+      "Moy.": "567"
+    },
+    {
+      "Rang Nat.": "196",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0842858A",
@@ -2467,7 +2571,7 @@
       "Moy.": "567"
     },
     {
-      "Rang Nat.": "189",
+      "Rang Nat.": "197",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0448233K",
@@ -2480,7 +2584,7 @@
       "Moy.": "566"
     },
     {
-      "Rang Nat.": "190",
+      "Rang Nat.": "198",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0059661Z",
@@ -2493,7 +2597,7 @@
       "Moy.": "566"
     },
     {
-      "Rang Nat.": "191",
+      "Rang Nat.": "199",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0676610W",
@@ -2506,20 +2610,33 @@
       "Moy.": "566"
     },
     {
-      "Rang Nat.": "192",
+      "Rang Nat.": "200",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0639686L",
-      "Nom": "RIVIERE ALEXANDRE",
-      "Club": "0289126",
-      "Ville": "LES ARCHERS MALAYSIENS",
-      "S1": "573",
-      "S2": "566",
-      "S3": "559",
+      "Licence": "0717972E",
+      "Nom": "HAMARD CORENTIN",
+      "Club": "0961081",
+      "Ville": "BANVOU",
+      "S1": "570",
+      "S2": "570",
+      "S3": "558",
       "Moy.": "566"
     },
     {
-      "Rang Nat.": "193",
+      "Rang Nat.": "201",
+      "Rang Reg.": "12",
+      "Rang Dep.": "2",
+      "Licence": "0643992S",
+      "Nom": "STAUDER VALENTIN",
+      "Club": "0657105",
+      "Ville": "MARLY POURNOY",
+      "S1": "569",
+      "S2": "565",
+      "S3": "564",
+      "Moy.": "566"
+    },
+    {
+      "Rang Nat.": "202",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0407602W",
@@ -2532,7 +2649,7 @@
       "Moy.": "566"
     },
     {
-      "Rang Nat.": "194",
+      "Rang Nat.": "203",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0820973M",
@@ -2545,21 +2662,21 @@
       "Moy.": "566"
     },
     {
-      "Rang Nat.": "195",
+      "Rang Nat.": "204",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0867103D",
-      "Nom": "SECEMBER HUGO",
-      "Club": "0762297",
-      "Ville": "WINGLES",
-      "S1": "570",
-      "S2": "567",
+      "Licence": "0884607E",
+      "Nom": "DESCHAMPS TOM",
+      "Club": "0927038",
+      "Ville": "PONT AUDEMER",
+      "S1": "572",
+      "S2": "565",
       "S3": "560",
       "Moy.": "565"
     },
     {
-      "Rang Nat.": "196",
-      "Rang Reg.": "11",
+      "Rang Nat.": "205",
+      "Rang Reg.": "13",
       "Rang Dep.": "",
       "Licence": "1074612Y",
       "Nom": "JOLLY MAXENCE",
@@ -2571,7 +2688,7 @@
       "Moy.": "565"
     },
     {
-      "Rang Nat.": "197",
+      "Rang Nat.": "206",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0743208K",
@@ -2584,20 +2701,7 @@
       "Moy.": "565"
     },
     {
-      "Rang Nat.": "198",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0946825H",
-      "Nom": "BRUYERE THEO",
-      "Club": "0142122",
-      "Ville": "TERRENOIRE",
-      "S1": "576",
-      "S2": "561",
-      "S3": "559",
-      "Moy.": "565"
-    },
-    {
-      "Rang Nat.": "199",
+      "Rang Nat.": "207",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0934314J",
@@ -2610,20 +2714,33 @@
       "Moy.": "565"
     },
     {
-      "Rang Nat.": "200",
+      "Rang Nat.": "208",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0952953U",
-      "Nom": "MKIRI SOFIANE",
-      "Club": "0163168",
-      "Ville": "ST BEAUZIRE",
-      "S1": "567",
-      "S2": "566",
-      "S3": "563",
+      "Licence": "0906689G",
+      "Nom": "DOCQUOIS NATHAN",
+      "Club": "0895293",
+      "Ville": "SARCELLES",
+      "S1": "566",
+      "S2": "565",
+      "S3": "565",
       "Moy.": "565"
     },
     {
-      "Rang Nat.": "201",
+      "Rang Nat.": "209",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0859770H",
+      "Nom": "POURADIER DORIAN",
+      "Club": "0163157",
+      "Ville": "RIOM",
+      "S1": "570",
+      "S2": "568",
+      "S3": "557",
+      "Moy.": "565"
+    },
+    {
+      "Rang Nat.": "210",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0779892J",
@@ -2636,7 +2753,7 @@
       "Moy.": "565"
     },
     {
-      "Rang Nat.": "202",
+      "Rang Nat.": "211",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0636749U",
@@ -2649,7 +2766,20 @@
       "Moy.": "565"
     },
     {
-      "Rang Nat.": "203",
+      "Rang Nat.": "212",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0743104X",
+      "Nom": "SOLBACH JULIEN",
+      "Club": "0895292",
+      "Ville": "SAINT OUEN L'AUMONE",
+      "S1": "567",
+      "S2": "563",
+      "S3": "0",
+      "Moy.": "565"
+    },
+    {
+      "Rang Nat.": "213",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0045436M",
@@ -2662,8 +2792,8 @@
       "Moy.": "565"
     },
     {
-      "Rang Nat.": "204",
-      "Rang Reg.": "12",
+      "Rang Nat.": "214",
+      "Rang Reg.": "14",
       "Rang Dep.": "",
       "Licence": "0452819V",
       "Nom": "BACKES ARNAUD",
@@ -2675,20 +2805,33 @@
       "Moy.": "565"
     },
     {
-      "Rang Nat.": "205",
-      "Rang Reg.": "13",
-      "Rang Dep.": "1",
-      "Licence": "0643992S",
-      "Nom": "STAUDER VALENTIN",
-      "Club": "0657105",
-      "Ville": "MARLY POURNOY",
+      "Rang Nat.": "215",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0046609M",
+      "Nom": "HAINNEVILLE EDOUARD",
+      "Club": "0760197",
+      "Ville": "BEAUVAIS",
       "S1": "569",
-      "S2": "565",
-      "S3": "559",
+      "S2": "564",
+      "S3": "561",
       "Moy.": "564"
     },
     {
-      "Rang Nat.": "206",
+      "Rang Nat.": "216",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0009382Y",
+      "Nom": "DELAHAIE YANN",
+      "Club": "0138093",
+      "Ville": "ST CLAIR DU RHONE",
+      "S1": "568",
+      "S2": "565",
+      "S3": "561",
+      "Moy.": "564"
+    },
+    {
+      "Rang Nat.": "217",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0666213V",
@@ -2701,7 +2844,20 @@
       "Moy.": "564"
     },
     {
-      "Rang Nat.": "207",
+      "Rang Nat.": "218",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1033268U",
+      "Nom": "HERMANOVITS CYRIL",
+      "Club": "0322020",
+      "Ville": "PLESLIN TRIGAVOU",
+      "S1": "566",
+      "S2": "566",
+      "S3": "561",
+      "Moy.": "564"
+    },
+    {
+      "Rang Nat.": "219",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0797461F",
@@ -2714,21 +2870,8 @@
       "Moy.": "564"
     },
     {
-      "Rang Nat.": "208",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0717972E",
-      "Nom": "HAMARD CORENTIN",
-      "Club": "0961081",
-      "Ville": "BANVOU",
-      "S1": "570",
-      "S2": "558",
-      "S3": "0",
-      "Moy.": "564"
-    },
-    {
-      "Rang Nat.": "209",
-      "Rang Reg.": "14",
+      "Rang Nat.": "220",
+      "Rang Reg.": "15",
       "Rang Dep.": "",
       "Licence": "0930817H",
       "Nom": "IUNG EVANN",
@@ -2740,7 +2883,7 @@
       "Moy.": "564"
     },
     {
-      "Rang Nat.": "210",
+      "Rang Nat.": "221",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1049369B",
@@ -2753,7 +2896,7 @@
       "Moy.": "564"
     },
     {
-      "Rang Nat.": "211",
+      "Rang Nat.": "222",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0597842D",
@@ -2766,7 +2909,7 @@
       "Moy.": "564"
     },
     {
-      "Rang Nat.": "212",
+      "Rang Nat.": "223",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0413208P",
@@ -2779,7 +2922,7 @@
       "Moy.": "564"
     },
     {
-      "Rang Nat.": "213",
+      "Rang Nat.": "224",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0655427W",
@@ -2792,72 +2935,46 @@
       "Moy.": "564"
     },
     {
-      "Rang Nat.": "214",
+      "Rang Nat.": "225",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0720800D",
-      "Nom": "LURON GABRIEL",
-      "Club": "0895276",
-      "Ville": "ERAGNY SUR OISE",
+      "Licence": "0593973Y",
+      "Nom": "MOURIER RAPHAEL",
+      "Club": "0892209",
+      "Ville": "VILLENEUVE LA GARENNE",
       "S1": "564",
       "S2": "0",
       "S3": "0",
       "Moy.": "564"
     },
     {
-      "Rang Nat.": "215",
+      "Rang Nat.": "226",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0615279G",
-      "Nom": "LE CALLOCH STEVEN",
-      "Club": "0329030",
-      "Ville": "LOGONNA-DAOULAS",
-      "S1": "571",
-      "S2": "566",
-      "S3": "554",
-      "Moy.": "563"
-    },
-    {
-      "Rang Nat.": "216",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0859770H",
-      "Nom": "POURADIER DORIAN",
-      "Club": "0163157",
-      "Ville": "RIOM",
-      "S1": "570",
-      "S2": "557",
+      "Licence": "0748734S",
+      "Nom": "CALVET JULIEN",
+      "Club": "0877072",
+      "Ville": "BRIE COMTE ROBERT",
+      "S1": "568",
+      "S2": "559",
       "S3": "0",
       "Moy.": "563"
     },
     {
-      "Rang Nat.": "217",
+      "Rang Nat.": "227",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0813024X",
-      "Nom": "LE GOURRIEREC JOHAN",
-      "Club": "0356111",
-      "Ville": "QUEVEN",
-      "S1": "575",
-      "S2": "561",
-      "S3": "554",
+      "Licence": "0975400T",
+      "Nom": "JAMBERT ANGEL",
+      "Club": "1134127",
+      "Ville": "LUNEL",
+      "S1": "577",
+      "S2": "564",
+      "S3": "549",
       "Moy.": "563"
     },
     {
-      "Rang Nat.": "218",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0009382Y",
-      "Nom": "DELAHAIE YANN",
-      "Club": "0138093",
-      "Ville": "ST CLAIR DU RHONE",
-      "S1": "568",
-      "S2": "565",
-      "S3": "557",
-      "Moy.": "563"
-    },
-    {
-      "Rang Nat.": "219",
+      "Rang Nat.": "228",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1018222C",
@@ -2870,7 +2987,7 @@
       "Moy.": "563"
     },
     {
-      "Rang Nat.": "220",
+      "Rang Nat.": "229",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0992192V",
@@ -2883,20 +3000,20 @@
       "Moy.": "563"
     },
     {
-      "Rang Nat.": "221",
+      "Rang Nat.": "230",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0975400T",
-      "Nom": "JAMBERT ANGEL",
-      "Club": "1134127",
-      "Ville": "LUNEL",
-      "S1": "577",
-      "S2": "549",
-      "S3": "0",
+      "Licence": "1074651L",
+      "Nom": "BOULANGER GHISLAIN",
+      "Club": "0760171",
+      "Ville": "COMPIEGNE",
+      "S1": "568",
+      "S2": "562",
+      "S3": "559",
       "Moy.": "563"
     },
     {
-      "Rang Nat.": "222",
+      "Rang Nat.": "231",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0748086M",
@@ -2909,7 +3026,7 @@
       "Moy.": "563"
     },
     {
-      "Rang Nat.": "223",
+      "Rang Nat.": "232",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0785324N",
@@ -2922,20 +3039,7 @@
       "Moy.": "563"
     },
     {
-      "Rang Nat.": "224",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0743104X",
-      "Nom": "SOLBACH JULIEN",
-      "Club": "0895292",
-      "Ville": "SAINT OUEN L'AUMONE",
-      "S1": "563",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "563"
-    },
-    {
-      "Rang Nat.": "225",
+      "Rang Nat.": "233",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0837726X",
@@ -2948,7 +3052,7 @@
       "Moy.": "562"
     },
     {
-      "Rang Nat.": "226",
+      "Rang Nat.": "234",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0886906D",
@@ -2961,7 +3065,7 @@
       "Moy.": "562"
     },
     {
-      "Rang Nat.": "227",
+      "Rang Nat.": "235",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0850332Z",
@@ -2974,7 +3078,7 @@
       "Moy.": "562"
     },
     {
-      "Rang Nat.": "228",
+      "Rang Nat.": "236",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1014650S",
@@ -2987,7 +3091,7 @@
       "Moy.": "562"
     },
     {
-      "Rang Nat.": "229",
+      "Rang Nat.": "237",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0452914Y",
@@ -3000,7 +3104,20 @@
       "Moy.": "562"
     },
     {
-      "Rang Nat.": "230",
+      "Rang Nat.": "238",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0980342P",
+      "Nom": "PARTIOT MAURIN MORGAN",
+      "Club": "0927048",
+      "Ville": "ST SEBASTIEN DE MORSENT",
+      "S1": "566",
+      "S2": "564",
+      "S3": "557",
+      "Moy.": "562"
+    },
+    {
+      "Rang Nat.": "239",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0922853B",
@@ -3013,7 +3130,20 @@
       "Moy.": "562"
     },
     {
-      "Rang Nat.": "231",
+      "Rang Nat.": "240",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0725153K",
+      "Nom": "HADJAL FLORIAN",
+      "Club": "0878143",
+      "Ville": "ELANCOURT",
+      "S1": "565",
+      "S2": "563",
+      "S3": "559",
+      "Moy.": "562"
+    },
+    {
+      "Rang Nat.": "241",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0719151L",
@@ -3026,7 +3156,7 @@
       "Moy.": "562"
     },
     {
-      "Rang Nat.": "232",
+      "Rang Nat.": "242",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0835801E",
@@ -3039,7 +3169,7 @@
       "Moy.": "562"
     },
     {
-      "Rang Nat.": "233",
+      "Rang Nat.": "243",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0417375U",
@@ -3052,7 +3182,20 @@
       "Moy.": "562"
     },
     {
-      "Rang Nat.": "234",
+      "Rang Nat.": "244",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0772342C",
+      "Nom": "JEANNEAU QUENTIN",
+      "Club": "1285133",
+      "Ville": "AIZENAY",
+      "S1": "569",
+      "S2": "555",
+      "S3": "0",
+      "Moy.": "562"
+    },
+    {
+      "Rang Nat.": "245",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1036009F",
@@ -3065,7 +3208,7 @@
       "Moy.": "562"
     },
     {
-      "Rang Nat.": "235",
+      "Rang Nat.": "246",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0853553A",
@@ -3078,7 +3221,7 @@
       "Moy.": "562"
     },
     {
-      "Rang Nat.": "236",
+      "Rang Nat.": "247",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1058817L",
@@ -3091,7 +3234,7 @@
       "Moy.": "562"
     },
     {
-      "Rang Nat.": "237",
+      "Rang Nat.": "248",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0613758D",
@@ -3104,20 +3247,20 @@
       "Moy.": "562"
     },
     {
-      "Rang Nat.": "238",
+      "Rang Nat.": "249",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0778917Z",
-      "Nom": "BERTHON ANTOINE",
-      "Club": "0437088",
-      "Ville": "CHAMBRAY LES TOURS",
-      "S1": "562",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "562"
+      "Licence": "0681276T",
+      "Nom": "LECLERC THOMAS",
+      "Club": "0760214",
+      "Ville": "ESTREES ST DENIS",
+      "S1": "569",
+      "S2": "558",
+      "S3": "558",
+      "Moy.": "561"
     },
     {
-      "Rang Nat.": "239",
+      "Rang Nat.": "250",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0728721N",
@@ -3130,7 +3273,7 @@
       "Moy.": "561"
     },
     {
-      "Rang Nat.": "240",
+      "Rang Nat.": "251",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1077456I",
@@ -3143,7 +3286,7 @@
       "Moy.": "561"
     },
     {
-      "Rang Nat.": "241",
+      "Rang Nat.": "252",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0895829C",
@@ -3156,7 +3299,7 @@
       "Moy.": "561"
     },
     {
-      "Rang Nat.": "242",
+      "Rang Nat.": "253",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0675686S",
@@ -3169,20 +3312,7 @@
       "Moy.": "561"
     },
     {
-      "Rang Nat.": "243",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0725153K",
-      "Nom": "HADJAL FLORIAN",
-      "Club": "0878143",
-      "Ville": "ELANCOURT",
-      "S1": "565",
-      "S2": "563",
-      "S3": "556",
-      "Moy.": "561"
-    },
-    {
-      "Rang Nat.": "244",
+      "Rang Nat.": "254",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0648871V",
@@ -3195,7 +3325,7 @@
       "Moy.": "561"
     },
     {
-      "Rang Nat.": "245",
+      "Rang Nat.": "255",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0456639X",
@@ -3208,20 +3338,7 @@
       "Moy.": "561"
     },
     {
-      "Rang Nat.": "246",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0046609M",
-      "Nom": "HAINNEVILLE EDOUARD",
-      "Club": "0760197",
-      "Ville": "BEAUVAIS",
-      "S1": "564",
-      "S2": "561",
-      "S3": "559",
-      "Moy.": "561"
-    },
-    {
-      "Rang Nat.": "247",
+      "Rang Nat.": "256",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0832054G",
@@ -3234,7 +3351,7 @@
       "Moy.": "561"
     },
     {
-      "Rang Nat.": "248",
+      "Rang Nat.": "257",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0938835Y",
@@ -3247,33 +3364,20 @@
       "Moy.": "561"
     },
     {
-      "Rang Nat.": "249",
-      "Rang Reg.": "15",
-      "Rang Dep.": "2",
-      "Licence": "0947594U",
-      "Nom": "MICHELOT THIBAUT",
-      "Club": "0657105",
-      "Ville": "MARLY POURNOY",
-      "S1": "567",
-      "S2": "558",
+      "Rang Nat.": "258",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0384548M",
+      "Nom": "CAMPFORT JORDANE",
+      "Club": "1244036",
+      "Ville": "LA TURBALLE",
+      "S1": "564",
+      "S2": "561",
       "S3": "558",
       "Moy.": "561"
     },
     {
-      "Rang Nat.": "250",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0692988Y",
-      "Nom": "BARRES YANN",
-      "Club": "0893227",
-      "Ville": "GAGNY",
-      "S1": "561",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "561"
-    },
-    {
-      "Rang Nat.": "251",
+      "Rang Nat.": "259",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0911539D",
@@ -3286,7 +3390,20 @@
       "Moy.": "561"
     },
     {
-      "Rang Nat.": "252",
+      "Rang Nat.": "260",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0692988Y",
+      "Nom": "BARRES YANN",
+      "Club": "0893227",
+      "Ville": "GAGNY",
+      "S1": "561",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "561"
+    },
+    {
+      "Rang Nat.": "261",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0895051G",
@@ -3299,20 +3416,59 @@
       "Moy.": "560"
     },
     {
-      "Rang Nat.": "253",
+      "Rang Nat.": "262",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0980342P",
-      "Nom": "PARTIOT MAURIN MORGAN",
-      "Club": "0927048",
-      "Ville": "ST SEBASTIEN DE MORSENT",
-      "S1": "564",
-      "S2": "557",
-      "S3": "0",
+      "Licence": "0803413A",
+      "Nom": "POIRIER LUCAS",
+      "Club": "0335067",
+      "Ville": "RENNES CIE",
+      "S1": "562",
+      "S2": "561",
+      "S3": "559",
       "Moy.": "560"
     },
     {
-      "Rang Nat.": "254",
+      "Rang Nat.": "263",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0032706A",
+      "Nom": "LE DOZE THOMAS",
+      "Club": "0329049",
+      "Ville": "QUIMPER",
+      "S1": "569",
+      "S2": "560",
+      "S3": "552",
+      "Moy.": "560"
+    },
+    {
+      "Rang Nat.": "264",
+      "Rang Reg.": "16",
+      "Rang Dep.": "3",
+      "Licence": "0892748D",
+      "Nom": "MALARD ETHAN",
+      "Club": "0657110",
+      "Ville": "HAYANGE",
+      "S1": "567",
+      "S2": "558",
+      "S3": "556",
+      "Moy.": "560"
+    },
+    {
+      "Rang Nat.": "265",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0031013K",
+      "Nom": "PLANCHON BENJAMIN",
+      "Club": "0126063",
+      "Ville": "ANCONE",
+      "S1": "562",
+      "S2": "561",
+      "S3": "558",
+      "Moy.": "560"
+    },
+    {
+      "Rang Nat.": "266",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0685432K",
@@ -3325,7 +3481,7 @@
       "Moy.": "560"
     },
     {
-      "Rang Nat.": "255",
+      "Rang Nat.": "267",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0755445L",
@@ -3338,33 +3494,7 @@
       "Moy.": "560"
     },
     {
-      "Rang Nat.": "256",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0031013K",
-      "Nom": "PLANCHON BENJAMIN",
-      "Club": "0126063",
-      "Ville": "ANCONE",
-      "S1": "562",
-      "S2": "561",
-      "S3": "557",
-      "Moy.": "560"
-    },
-    {
-      "Rang Nat.": "257",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "1074651L",
-      "Nom": "BOULANGER GHISLAIN",
-      "Club": "0760171",
-      "Ville": "COMPIEGNE",
-      "S1": "562",
-      "S2": "559",
-      "S3": "559",
-      "Moy.": "560"
-    },
-    {
-      "Rang Nat.": "258",
+      "Rang Nat.": "268",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0033223M",
@@ -3377,20 +3507,7 @@
       "Moy.": "560"
     },
     {
-      "Rang Nat.": "259",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0811061N",
-      "Nom": "GORET MAXIME",
-      "Club": "0780304",
-      "Ville": "MOREUIL",
-      "S1": "560",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "560"
-    },
-    {
-      "Rang Nat.": "260",
+      "Rang Nat.": "269",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0805310M",
@@ -3403,7 +3520,20 @@
       "Moy.": "560"
     },
     {
-      "Rang Nat.": "261",
+      "Rang Nat.": "270",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0811061N",
+      "Nom": "GORET MAXIME",
+      "Club": "0780304",
+      "Ville": "MOREUIL",
+      "S1": "560",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "560"
+    },
+    {
+      "Rang Nat.": "271",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0930117X",
@@ -3416,7 +3546,7 @@
       "Moy.": "560"
     },
     {
-      "Rang Nat.": "262",
+      "Rang Nat.": "272",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0697080W",
@@ -3429,20 +3559,7 @@
       "Moy.": "559"
     },
     {
-      "Rang Nat.": "263",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0459286Z",
-      "Nom": "LAFAYE BENOIT",
-      "Club": "0103033",
-      "Ville": "VILLEFRANCHE D'ALLIER",
-      "S1": "561",
-      "S2": "558",
-      "S3": "0",
-      "Moy.": "559"
-    },
-    {
-      "Rang Nat.": "264",
+      "Rang Nat.": "273",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0708789Y",
@@ -3455,20 +3572,7 @@
       "Moy.": "559"
     },
     {
-      "Rang Nat.": "265",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0803413A",
-      "Nom": "POIRIER LUCAS",
-      "Club": "0335067",
-      "Ville": "RENNES CIE",
-      "S1": "562",
-      "S2": "559",
-      "S3": "557",
-      "Moy.": "559"
-    },
-    {
-      "Rang Nat.": "266",
+      "Rang Nat.": "274",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1000131H",
@@ -3481,20 +3585,20 @@
       "Moy.": "559"
     },
     {
-      "Rang Nat.": "267",
+      "Rang Nat.": "275",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "1033268U",
-      "Nom": "HERMANOVITS CYRIL",
-      "Club": "0322020",
-      "Ville": "PLESLIN TRIGAVOU",
+      "Licence": "0851785D",
+      "Nom": "HOSATTE BENOIT",
+      "Club": "0270065",
+      "Ville": "LURE",
       "S1": "561",
-      "S2": "557",
-      "S3": "0",
+      "S2": "559",
+      "S3": "557",
       "Moy.": "559"
     },
     {
-      "Rang Nat.": "268",
+      "Rang Nat.": "276",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0841515R",
@@ -3507,7 +3611,7 @@
       "Moy.": "559"
     },
     {
-      "Rang Nat.": "269",
+      "Rang Nat.": "277",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0785443T",
@@ -3520,20 +3624,7 @@
       "Moy.": "559"
     },
     {
-      "Rang Nat.": "270",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0720376T",
-      "Nom": "ASCENSIO FLAVIEN",
-      "Club": "0878121",
-      "Ville": "BAZAINVILLE",
-      "S1": "559",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "559"
-    },
-    {
-      "Rang Nat.": "271",
+      "Rang Nat.": "278",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0437403N",
@@ -3546,8 +3637,8 @@
       "Moy.": "558"
     },
     {
-      "Rang Nat.": "272",
-      "Rang Reg.": "16",
+      "Rang Nat.": "279",
+      "Rang Reg.": "17",
       "Rang Dep.": "",
       "Licence": "0419436J",
       "Nom": "MARBACH MAXIME",
@@ -3559,33 +3650,33 @@
       "Moy.": "558"
     },
     {
-      "Rang Nat.": "273",
+      "Rang Nat.": "280",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0730011R",
       "Nom": "VIENNET JORIS",
       "Club": "0225033",
-      "Ville": "ETALANS VERCEL",
+      "Ville": "VERCEL",
       "S1": "561",
       "S2": "560",
       "S3": "555",
       "Moy.": "558"
     },
     {
-      "Rang Nat.": "274",
+      "Rang Nat.": "281",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0851785D",
-      "Nom": "HOSATTE BENOIT",
-      "Club": "0270065",
-      "Ville": "LURE",
-      "S1": "561",
-      "S2": "559",
-      "S3": "556",
+      "Licence": "0891844W",
+      "Nom": "MEDRANO THOMAS",
+      "Club": "1040124",
+      "Ville": "DAX",
+      "S1": "560",
+      "S2": "558",
+      "S3": "558",
       "Moy.": "558"
     },
     {
-      "Rang Nat.": "275",
+      "Rang Nat.": "282",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0396444T",
@@ -3598,7 +3689,7 @@
       "Moy.": "558"
     },
     {
-      "Rang Nat.": "276",
+      "Rang Nat.": "283",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0443064S",
@@ -3611,7 +3702,7 @@
       "Moy.": "558"
     },
     {
-      "Rang Nat.": "277",
+      "Rang Nat.": "284",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0458882K",
@@ -3624,7 +3715,7 @@
       "Moy.": "558"
     },
     {
-      "Rang Nat.": "278",
+      "Rang Nat.": "285",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1039197V",
@@ -3637,7 +3728,7 @@
       "Moy.": "558"
     },
     {
-      "Rang Nat.": "279",
+      "Rang Nat.": "286",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0061330N",
@@ -3650,7 +3741,7 @@
       "Moy.": "558"
     },
     {
-      "Rang Nat.": "280",
+      "Rang Nat.": "287",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0808710H",
@@ -3663,7 +3754,7 @@
       "Moy.": "558"
     },
     {
-      "Rang Nat.": "281",
+      "Rang Nat.": "288",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0686145K",
@@ -3676,7 +3767,20 @@
       "Moy.": "558"
     },
     {
-      "Rang Nat.": "282",
+      "Rang Nat.": "289",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0037820J",
+      "Nom": "L'HUILLIER BAPTISTE",
+      "Club": "0762266",
+      "Ville": "ARRAS",
+      "S1": "558",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "558"
+    },
+    {
+      "Rang Nat.": "290",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0818728X",
@@ -3689,7 +3793,20 @@
       "Moy.": "558"
     },
     {
-      "Rang Nat.": "283",
+      "Rang Nat.": "291",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0592335T",
+      "Nom": "BOULANGER BRICE",
+      "Club": "0927044",
+      "Ville": "THUIT SIGNOL",
+      "S1": "565",
+      "S2": "562",
+      "S3": "546",
+      "Moy.": "557"
+    },
+    {
+      "Rang Nat.": "292",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0604548T",
@@ -3702,7 +3819,7 @@
       "Moy.": "557"
     },
     {
-      "Rang Nat.": "284",
+      "Rang Nat.": "293",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0755294X",
@@ -3715,7 +3832,20 @@
       "Moy.": "557"
     },
     {
-      "Rang Nat.": "285",
+      "Rang Nat.": "294",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0821137R",
+      "Nom": "RAIMBAULT THOMAS",
+      "Club": "0335065",
+      "Ville": "DOMLOUP",
+      "S1": "563",
+      "S2": "551",
+      "S3": "0",
+      "Moy.": "557"
+    },
+    {
+      "Rang Nat.": "295",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0390296K",
@@ -3728,20 +3858,7 @@
       "Moy.": "557"
     },
     {
-      "Rang Nat.": "286",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0830239J",
-      "Nom": "FOURNIER REMI",
-      "Club": "0702002",
-      "Ville": "CHAUNY",
-      "S1": "559",
-      "S2": "555",
-      "S3": "0",
-      "Moy.": "557"
-    },
-    {
-      "Rang Nat.": "287",
+      "Rang Nat.": "296",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0641228M",
@@ -3754,20 +3871,20 @@
       "Moy.": "557"
     },
     {
-      "Rang Nat.": "288",
-      "Rang Reg.": "17",
+      "Rang Nat.": "297",
+      "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0812716M",
-      "Nom": "DABROWSKI SYLVAIN",
-      "Club": "0668179",
-      "Ville": "COLMAR",
-      "S1": "557",
-      "S2": "0",
+      "Licence": "0830239J",
+      "Nom": "FOURNIER REMI",
+      "Club": "0702002",
+      "Ville": "CHAUNY",
+      "S1": "559",
+      "S2": "555",
       "S3": "0",
       "Moy.": "557"
     },
     {
-      "Rang Nat.": "289",
+      "Rang Nat.": "298",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0702538D",
@@ -3780,7 +3897,7 @@
       "Moy.": "557"
     },
     {
-      "Rang Nat.": "290",
+      "Rang Nat.": "299",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0794596S",
@@ -3793,7 +3910,20 @@
       "Moy.": "557"
     },
     {
-      "Rang Nat.": "291",
+      "Rang Nat.": "300",
+      "Rang Reg.": "18",
+      "Rang Dep.": "",
+      "Licence": "0900770Y",
+      "Nom": "BAUER LUCAS",
+      "Club": "0654079",
+      "Ville": "TOUL",
+      "S1": "565",
+      "S2": "555",
+      "S3": "550",
+      "Moy.": "556"
+    },
+    {
+      "Rang Nat.": "301",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0939349G",
@@ -3806,7 +3936,7 @@
       "Moy.": "556"
     },
     {
-      "Rang Nat.": "292",
+      "Rang Nat.": "302",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0800172C",
@@ -3819,8 +3949,8 @@
       "Moy.": "556"
     },
     {
-      "Rang Nat.": "293",
-      "Rang Reg.": "18",
+      "Rang Nat.": "303",
+      "Rang Reg.": "19",
       "Rang Dep.": "",
       "Licence": "0779343M",
       "Nom": "TAUPIN SIMON",
@@ -3832,7 +3962,7 @@
       "Moy.": "556"
     },
     {
-      "Rang Nat.": "294",
+      "Rang Nat.": "304",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0967429D",
@@ -3845,33 +3975,7 @@
       "Moy.": "556"
     },
     {
-      "Rang Nat.": "295",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0681276T",
-      "Nom": "LECLERC THOMAS",
-      "Club": "0760214",
-      "Ville": "ESTREES ST DENIS",
-      "S1": "558",
-      "S2": "558",
-      "S3": "554",
-      "Moy.": "556"
-    },
-    {
-      "Rang Nat.": "296",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0384548M",
-      "Nom": "CAMPFORT JORDANE",
-      "Club": "1244036",
-      "Ville": "LA TURBALLE",
-      "S1": "564",
-      "S2": "555",
-      "S3": "550",
-      "Moy.": "556"
-    },
-    {
-      "Rang Nat.": "297",
+      "Rang Nat.": "305",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0829108E",
@@ -3884,7 +3988,59 @@
       "Moy.": "556"
     },
     {
-      "Rang Nat.": "298",
+      "Rang Nat.": "306",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1065020A",
+      "Nom": "GAURIN KEVIN",
+      "Club": "0760170",
+      "Ville": "NOYON",
+      "S1": "564",
+      "S2": "559",
+      "S3": "545",
+      "Moy.": "556"
+    },
+    {
+      "Rang Nat.": "307",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0848539A",
+      "Nom": "BULTEL MAXENCE",
+      "Club": "0762333",
+      "Ville": "ENQUIN-LEZ-GUINEGATTE",
+      "S1": "562",
+      "S2": "558",
+      "S3": "548",
+      "Moy.": "556"
+    },
+    {
+      "Rang Nat.": "308",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0459286Z",
+      "Nom": "LAFAYE BENOIT",
+      "Club": "0103033",
+      "Ville": "VILLEFRANCHE D'ALLIER",
+      "S1": "561",
+      "S2": "558",
+      "S3": "549",
+      "Moy.": "556"
+    },
+    {
+      "Rang Nat.": "309",
+      "Rang Reg.": "20",
+      "Rang Dep.": "",
+      "Licence": "0812716M",
+      "Nom": "DABROWSKI SYLVAIN",
+      "Club": "0668179",
+      "Ville": "COLMAR",
+      "S1": "557",
+      "S2": "555",
+      "S3": "0",
+      "Moy.": "556"
+    },
+    {
+      "Rang Nat.": "310",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0442561V",
@@ -3897,7 +4053,7 @@
       "Moy.": "556"
     },
     {
-      "Rang Nat.": "299",
+      "Rang Nat.": "311",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0703046F",
@@ -3910,7 +4066,7 @@
       "Moy.": "555"
     },
     {
-      "Rang Nat.": "300",
+      "Rang Nat.": "312",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0743337A",
@@ -3923,7 +4079,7 @@
       "Moy.": "555"
     },
     {
-      "Rang Nat.": "301",
+      "Rang Nat.": "313",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0632012V",
@@ -3936,7 +4092,20 @@
       "Moy.": "555"
     },
     {
-      "Rang Nat.": "302",
+      "Rang Nat.": "314",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0808572H",
+      "Nom": "PHAN LUCAS",
+      "Club": "1249056",
+      "Ville": "ANGERS",
+      "S1": "560",
+      "S2": "555",
+      "S3": "552",
+      "Moy.": "555"
+    },
+    {
+      "Rang Nat.": "315",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0600365W",
@@ -3949,33 +4118,33 @@
       "Moy.": "555"
     },
     {
-      "Rang Nat.": "303",
-      "Rang Reg.": "19",
-      "Rang Dep.": "3",
-      "Licence": "0892748D",
-      "Nom": "MALARD ETHAN",
-      "Club": "0657110",
-      "Ville": "HAYANGE",
-      "S1": "558",
-      "S2": "556",
-      "S3": "553",
-      "Moy.": "555"
-    },
-    {
-      "Rang Nat.": "304",
+      "Rang Nat.": "316",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0592335T",
-      "Nom": "BOULANGER BRICE",
-      "Club": "0927044",
-      "Ville": "THUIT SIGNOL",
-      "S1": "565",
-      "S2": "546",
+      "Licence": "0720800D",
+      "Nom": "LURON GABRIEL",
+      "Club": "0895276",
+      "Ville": "ERAGNY SUR OISE",
+      "S1": "564",
+      "S2": "547",
       "S3": "0",
       "Moy.": "555"
     },
     {
-      "Rang Nat.": "305",
+      "Rang Nat.": "317",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0720376T",
+      "Nom": "ASCENSIO FLAVIEN",
+      "Club": "0878121",
+      "Ville": "BAZAINVILLE",
+      "S1": "559",
+      "S2": "552",
+      "S3": "0",
+      "Moy.": "555"
+    },
+    {
+      "Rang Nat.": "318",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0409168Y",
@@ -3988,7 +4157,7 @@
       "Moy.": "555"
     },
     {
-      "Rang Nat.": "306",
+      "Rang Nat.": "319",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0845630N",
@@ -4001,7 +4170,7 @@
       "Moy.": "555"
     },
     {
-      "Rang Nat.": "307",
+      "Rang Nat.": "320",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0779834W",
@@ -4014,7 +4183,20 @@
       "Moy.": "555"
     },
     {
-      "Rang Nat.": "308",
+      "Rang Nat.": "321",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0835879P",
+      "Nom": "MOREAU JULIEN",
+      "Club": "0895289",
+      "Ville": "PONTOISE",
+      "S1": "564",
+      "S2": "552",
+      "S3": "549",
+      "Moy.": "555"
+    },
+    {
+      "Rang Nat.": "322",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0058408M",
@@ -4027,7 +4209,7 @@
       "Moy.": "555"
     },
     {
-      "Rang Nat.": "309",
+      "Rang Nat.": "323",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0965261X",
@@ -4040,20 +4222,7 @@
       "Moy.": "555"
     },
     {
-      "Rang Nat.": "310",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0891844W",
-      "Nom": "MEDRANO THOMAS",
-      "Club": "1040124",
-      "Ville": "DAX",
-      "S1": "558",
-      "S2": "558",
-      "S3": "549",
-      "Moy.": "555"
-    },
-    {
-      "Rang Nat.": "311",
+      "Rang Nat.": "324",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1037215P",
@@ -4066,7 +4235,7 @@
       "Moy.": "555"
     },
     {
-      "Rang Nat.": "312",
+      "Rang Nat.": "325",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0772506F",
@@ -4079,7 +4248,7 @@
       "Moy.": "555"
     },
     {
-      "Rang Nat.": "313",
+      "Rang Nat.": "326",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0725684M",
@@ -4092,8 +4261,8 @@
       "Moy.": "555"
     },
     {
-      "Rang Nat.": "314",
-      "Rang Reg.": "20",
+      "Rang Nat.": "327",
+      "Rang Reg.": "21",
       "Rang Dep.": "",
       "Licence": "0971940G",
       "Nom": "COUVENT FLORIAN",
@@ -4105,7 +4274,7 @@
       "Moy.": "554"
     },
     {
-      "Rang Nat.": "315",
+      "Rang Nat.": "328",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1047259X",
@@ -4118,7 +4287,7 @@
       "Moy.": "554"
     },
     {
-      "Rang Nat.": "316",
+      "Rang Nat.": "329",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0686580H",
@@ -4131,46 +4300,7 @@
       "Moy.": "554"
     },
     {
-      "Rang Nat.": "317",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "1065020A",
-      "Nom": "GAURIN KEVIN",
-      "Club": "0760170",
-      "Ville": "NOYON",
-      "S1": "564",
-      "S2": "545",
-      "S3": "0",
-      "Moy.": "554"
-    },
-    {
-      "Rang Nat.": "318",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0032706A",
-      "Nom": "LE DOZE THOMAS",
-      "Club": "0329049",
-      "Ville": "QUIMPER",
-      "S1": "560",
-      "S2": "549",
-      "S3": "0",
-      "Moy.": "554"
-    },
-    {
-      "Rang Nat.": "319",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0768612Y",
-      "Nom": "MONFAUCON JULIEN",
-      "Club": "0760209",
-      "Ville": "ROUVRES EN MULTIEN",
-      "S1": "556",
-      "S2": "553",
-      "S3": "0",
-      "Moy.": "554"
-    },
-    {
-      "Rang Nat.": "320",
+      "Rang Nat.": "330",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0857523R",
@@ -4183,7 +4313,20 @@
       "Moy.": "554"
     },
     {
-      "Rang Nat.": "321",
+      "Rang Nat.": "331",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0768612Y",
+      "Nom": "MONFAUCON JULIEN",
+      "Club": "0760209",
+      "Ville": "ROUVRES EN MULTIEN",
+      "S1": "556",
+      "S2": "553",
+      "S3": "0",
+      "Moy.": "554"
+    },
+    {
+      "Rang Nat.": "332",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0701975S",
@@ -4196,8 +4339,8 @@
       "Moy.": "554"
     },
     {
-      "Rang Nat.": "322",
-      "Rang Reg.": "21",
+      "Rang Nat.": "333",
+      "Rang Reg.": "22",
       "Rang Dep.": "",
       "Licence": "0835959B",
       "Nom": "SCHEUER LUCIEN",
@@ -4209,7 +4352,7 @@
       "Moy.": "554"
     },
     {
-      "Rang Nat.": "323",
+      "Rang Nat.": "334",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0834837G",
@@ -4222,20 +4365,7 @@
       "Moy.": "554"
     },
     {
-      "Rang Nat.": "324",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0835879P",
-      "Nom": "MOREAU JULIEN",
-      "Club": "0895289",
-      "Ville": "PONTOISE",
-      "S1": "564",
-      "S2": "552",
-      "S3": "546",
-      "Moy.": "554"
-    },
-    {
-      "Rang Nat.": "325",
+      "Rang Nat.": "335",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0801151S",
@@ -4248,7 +4378,7 @@
       "Moy.": "554"
     },
     {
-      "Rang Nat.": "326",
+      "Rang Nat.": "336",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0024018G",
@@ -4261,7 +4391,7 @@
       "Moy.": "554"
     },
     {
-      "Rang Nat.": "327",
+      "Rang Nat.": "337",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0027602C",
@@ -4274,7 +4404,7 @@
       "Moy.": "554"
     },
     {
-      "Rang Nat.": "328",
+      "Rang Nat.": "338",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1078253Z",
@@ -4287,7 +4417,7 @@
       "Moy.": "554"
     },
     {
-      "Rang Nat.": "329",
+      "Rang Nat.": "339",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0452918C",
@@ -4300,59 +4430,59 @@
       "Moy.": "554"
     },
     {
-      "Rang Nat.": "330",
-      "Rang Reg.": "22",
-      "Rang Dep.": "4",
-      "Licence": "0652379H",
-      "Nom": "JABCON KEVIN",
-      "Club": "0657137",
-      "Ville": "CREUTZWALD",
+      "Rang Nat.": "340",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1002736M",
+      "Nom": "RAINTEAU GAUDRY TEDDY",
+      "Club": "0927038",
+      "Ville": "PONT AUDEMER",
       "S1": "554",
       "S2": "0",
       "S3": "0",
       "Moy.": "554"
     },
     {
-      "Rang Nat.": "331",
+      "Rang Nat.": "341",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0592971J",
-      "Nom": "SIMON MARC",
-      "Club": "0891175",
-      "Ville": "DRAVEIL SENART",
-      "S1": "554",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "554"
-    },
-    {
-      "Rang Nat.": "332",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0808572H",
-      "Nom": "PHAN LUCAS",
-      "Club": "1249056",
-      "Ville": "ANGERS",
-      "S1": "555",
-      "S2": "552",
-      "S3": "0",
+      "Licence": "0778917Z",
+      "Nom": "BERTHON ANTOINE",
+      "Club": "0437088",
+      "Ville": "CHAMBRAY LES TOURS",
+      "S1": "562",
+      "S2": "556",
+      "S3": "543",
       "Moy.": "553"
     },
     {
-      "Rang Nat.": "333",
+      "Rang Nat.": "342",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0967542B",
-      "Nom": "GILLES ADRIEN",
-      "Club": "0760212",
-      "Ville": "LE PLESSIS BELLEVILLE",
-      "S1": "559",
-      "S2": "547",
-      "S3": "0",
+      "Licence": "0632785K",
+      "Nom": "BEAUSSEIN ERWAN",
+      "Club": "0961083",
+      "Ville": "SEES",
+      "S1": "560",
+      "S2": "555",
+      "S3": "546",
       "Moy.": "553"
     },
     {
-      "Rang Nat.": "334",
+      "Rang Nat.": "343",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0866593Z",
+      "Nom": "SOREL BENJAMIN",
+      "Club": "0894257",
+      "Ville": "VILLIERS SUR MARNE",
+      "S1": "560",
+      "S2": "553",
+      "S3": "547",
+      "Moy.": "553"
+    },
+    {
+      "Rang Nat.": "344",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0728671J",
@@ -4365,7 +4495,7 @@
       "Moy.": "553"
     },
     {
-      "Rang Nat.": "335",
+      "Rang Nat.": "345",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0978452K",
@@ -4378,33 +4508,7 @@
       "Moy.": "553"
     },
     {
-      "Rang Nat.": "336",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0700697C",
-      "Nom": "HAMARD ANTHONY",
-      "Club": "0961081",
-      "Ville": "BANVOU",
-      "S1": "553",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "553"
-    },
-    {
-      "Rang Nat.": "337",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0828301C",
-      "Nom": "DELSART AURELIEN",
-      "Club": "0289107",
-      "Ville": "BRIENON/ARMANCON",
-      "S1": "553",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "553"
-    },
-    {
-      "Rang Nat.": "338",
+      "Rang Nat.": "346",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0609247A",
@@ -4417,20 +4521,20 @@
       "Moy.": "553"
     },
     {
-      "Rang Nat.": "339",
+      "Rang Nat.": "347",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "1037279B",
-      "Nom": "DE JOUX ALAN",
-      "Club": "1285113",
-      "Ville": "LA GARNACHE",
-      "S1": "561",
-      "S2": "544",
+      "Licence": "0828301C",
+      "Nom": "DELSART AURELIEN",
+      "Club": "0289107",
+      "Ville": "BRIENON/ARMANCON",
+      "S1": "553",
+      "S2": "0",
       "S3": "0",
-      "Moy.": "552"
+      "Moy.": "553"
     },
     {
-      "Rang Nat.": "340",
+      "Rang Nat.": "348",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0643881W",
@@ -4443,7 +4547,7 @@
       "Moy.": "552"
     },
     {
-      "Rang Nat.": "341",
+      "Rang Nat.": "349",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0688369C",
@@ -4456,7 +4560,7 @@
       "Moy.": "552"
     },
     {
-      "Rang Nat.": "342",
+      "Rang Nat.": "350",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1074181J",
@@ -4469,46 +4573,7 @@
       "Moy.": "552"
     },
     {
-      "Rang Nat.": "343",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0768691J",
-      "Nom": "CELIE KEVIN",
-      "Club": "0893231",
-      "Ville": "NOISY LE SEC",
-      "S1": "552",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "552"
-    },
-    {
-      "Rang Nat.": "344",
-      "Rang Reg.": "23",
-      "Rang Dep.": "",
-      "Licence": "1063366K",
-      "Nom": "DHALLUIN MICHAËL",
-      "Club": "0668179",
-      "Ville": "COLMAR",
-      "S1": "552",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "552"
-    },
-    {
-      "Rang Nat.": "345",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0772041A",
-      "Nom": "SALSON ARNAUD",
-      "Club": "0174287",
-      "Ville": "PASSY",
-      "S1": "552",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "552"
-    },
-    {
-      "Rang Nat.": "346",
+      "Rang Nat.": "351",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0700760W",
@@ -4521,20 +4586,46 @@
       "Moy.": "552"
     },
     {
-      "Rang Nat.": "347",
+      "Rang Nat.": "352",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0848539A",
-      "Nom": "BULTEL MAXENCE",
-      "Club": "0762333",
-      "Ville": "ENQUIN-LEZ-GUINEGATTE",
-      "S1": "562",
-      "S2": "548",
-      "S3": "545",
-      "Moy.": "551"
+      "Licence": "0772041A",
+      "Nom": "SALSON ARNAUD",
+      "Club": "0174287",
+      "Ville": "PASSY",
+      "S1": "552",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "552"
     },
     {
-      "Rang Nat.": "348",
+      "Rang Nat.": "353",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0768691J",
+      "Nom": "CELIE KEVIN",
+      "Club": "0893231",
+      "Ville": "NOISY LE SEC",
+      "S1": "552",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "552"
+    },
+    {
+      "Rang Nat.": "354",
+      "Rang Reg.": "23",
+      "Rang Dep.": "",
+      "Licence": "1063366K",
+      "Nom": "DHALLUIN MICHAËL",
+      "Club": "0668179",
+      "Ville": "COLMAR",
+      "S1": "552",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "552"
+    },
+    {
+      "Rang Nat.": "355",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0669224T",
@@ -4547,7 +4638,7 @@
       "Moy.": "551"
     },
     {
-      "Rang Nat.": "349",
+      "Rang Nat.": "356",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0995449K",
@@ -4560,7 +4651,20 @@
       "Moy.": "551"
     },
     {
-      "Rang Nat.": "350",
+      "Rang Nat.": "357",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0940421X",
+      "Nom": "CHEVER LUCAS",
+      "Club": "0329051",
+      "Ville": "LANDIVISIAU",
+      "S1": "553",
+      "S2": "553",
+      "S3": "549",
+      "Moy.": "551"
+    },
+    {
+      "Rang Nat.": "358",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1030029F",
@@ -4573,7 +4677,20 @@
       "Moy.": "551"
     },
     {
-      "Rang Nat.": "351",
+      "Rang Nat.": "359",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0789243Y",
+      "Nom": "BORDEAU-AUBERT KORANTIN",
+      "Club": "0335065",
+      "Ville": "DOMLOUP",
+      "S1": "553",
+      "S2": "551",
+      "S3": "551",
+      "Moy.": "551"
+    },
+    {
+      "Rang Nat.": "360",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0988338F",
@@ -4586,21 +4703,8 @@
       "Moy.": "551"
     },
     {
-      "Rang Nat.": "352",
+      "Rang Nat.": "361",
       "Rang Reg.": "24",
-      "Rang Dep.": "",
-      "Licence": "0900770Y",
-      "Nom": "BAUER LUCAS",
-      "Club": "0654079",
-      "Ville": "TOUL",
-      "S1": "555",
-      "S2": "550",
-      "S3": "549",
-      "Moy.": "551"
-    },
-    {
-      "Rang Nat.": "353",
-      "Rang Reg.": "25",
       "Rang Dep.": "",
       "Licence": "1074610W",
       "Nom": "DE SOLA FERON LUC",
@@ -4612,7 +4716,7 @@
       "Moy.": "551"
     },
     {
-      "Rang Nat.": "354",
+      "Rang Nat.": "362",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0722031S",
@@ -4625,7 +4729,7 @@
       "Moy.": "551"
     },
     {
-      "Rang Nat.": "355",
+      "Rang Nat.": "363",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0747482F",
@@ -4638,33 +4742,20 @@
       "Moy.": "551"
     },
     {
-      "Rang Nat.": "356",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0709418G",
-      "Nom": "TAILLEFER LOUIS",
-      "Club": "1047144",
-      "Ville": "BOE",
-      "S1": "551",
-      "S2": "0",
+      "Rang Nat.": "364",
+      "Rang Reg.": "25",
+      "Rang Dep.": "4",
+      "Licence": "0652379H",
+      "Nom": "JABCON KEVIN",
+      "Club": "0657137",
+      "Ville": "CREUTZWALD",
+      "S1": "554",
+      "S2": "548",
       "S3": "0",
       "Moy.": "551"
     },
     {
-      "Rang Nat.": "357",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0789243Y",
-      "Nom": "BORDEAU-AUBERT KORANTIN",
-      "Club": "0335065",
-      "Ville": "DOMLOUP",
-      "S1": "551",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "551"
-    },
-    {
-      "Rang Nat.": "358",
+      "Rang Nat.": "365",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0730195R",
@@ -4677,7 +4768,20 @@
       "Moy.": "551"
     },
     {
-      "Rang Nat.": "359",
+      "Rang Nat.": "366",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0709418G",
+      "Nom": "TAILLEFER LOUIS",
+      "Club": "1047144",
+      "Ville": "BOE",
+      "S1": "551",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "551"
+    },
+    {
+      "Rang Nat.": "367",
       "Rang Reg.": "26",
       "Rang Dep.": "5",
       "Licence": "0634969J",
@@ -4690,20 +4794,33 @@
       "Moy.": "551"
     },
     {
-      "Rang Nat.": "360",
+      "Rang Nat.": "368",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0866593Z",
-      "Nom": "SOREL BENJAMIN",
-      "Club": "0894257",
-      "Ville": "VILLIERS SUR MARNE",
-      "S1": "560",
+      "Licence": "0967542B",
+      "Nom": "GILLES ADRIEN",
+      "Club": "0760212",
+      "Ville": "LE PLESSIS BELLEVILLE",
+      "S1": "559",
       "S2": "547",
-      "S3": "545",
+      "S3": "546",
       "Moy.": "550"
     },
     {
-      "Rang Nat.": "361",
+      "Rang Nat.": "369",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1088760C",
+      "Nom": "MEIGNEN VINCENT",
+      "Club": "0329129",
+      "Ville": "POULDREUZIC",
+      "S1": "557",
+      "S2": "549",
+      "S3": "546",
+      "Moy.": "550"
+    },
+    {
+      "Rang Nat.": "370",
       "Rang Reg.": "27",
       "Rang Dep.": "",
       "Licence": "0810099T",
@@ -4716,20 +4833,7 @@
       "Moy.": "550"
     },
     {
-      "Rang Nat.": "362",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0404385Z",
-      "Nom": "HAMON STEVE",
-      "Club": "1244036",
-      "Ville": "LA TURBALLE",
-      "S1": "554",
-      "S2": "547",
-      "S3": "0",
-      "Moy.": "550"
-    },
-    {
-      "Rang Nat.": "363",
+      "Rang Nat.": "371",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0783579S",
@@ -4742,7 +4846,7 @@
       "Moy.": "550"
     },
     {
-      "Rang Nat.": "364",
+      "Rang Nat.": "372",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0051107B",
@@ -4755,7 +4859,7 @@
       "Moy.": "550"
     },
     {
-      "Rang Nat.": "365",
+      "Rang Nat.": "373",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0599481K",
@@ -4768,7 +4872,7 @@
       "Moy.": "550"
     },
     {
-      "Rang Nat.": "366",
+      "Rang Nat.": "374",
       "Rang Reg.": "28",
       "Rang Dep.": "",
       "Licence": "0808609Y",
@@ -4781,20 +4885,7 @@
       "Moy.": "550"
     },
     {
-      "Rang Nat.": "367",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "1088760C",
-      "Nom": "MEIGNEN VINCENT",
-      "Club": "0329129",
-      "Ville": "POULDREUZIC",
-      "S1": "557",
-      "S2": "549",
-      "S3": "544",
-      "Moy.": "550"
-    },
-    {
-      "Rang Nat.": "368",
+      "Rang Nat.": "375",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0869742X",
@@ -4807,7 +4898,7 @@
       "Moy.": "550"
     },
     {
-      "Rang Nat.": "369",
+      "Rang Nat.": "376",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0876511E",
@@ -4820,7 +4911,33 @@
       "Moy.": "550"
     },
     {
-      "Rang Nat.": "370",
+      "Rang Nat.": "377",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0000553B",
+      "Nom": "PINARDON JEAN THOMAS",
+      "Club": "1033111",
+      "Ville": "MERIGNAC",
+      "S1": "554",
+      "S2": "549",
+      "S3": "547",
+      "Moy.": "550"
+    },
+    {
+      "Rang Nat.": "378",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0592971J",
+      "Nom": "SIMON MARC",
+      "Club": "0891175",
+      "Ville": "DRAVEIL SENART",
+      "S1": "554",
+      "S2": "546",
+      "S3": "0",
+      "Moy.": "550"
+    },
+    {
+      "Rang Nat.": "379",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0925835T",
@@ -4833,7 +4950,7 @@
       "Moy.": "550"
     },
     {
-      "Rang Nat.": "371",
+      "Rang Nat.": "380",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0888916N",
@@ -4846,20 +4963,7 @@
       "Moy.": "550"
     },
     {
-      "Rang Nat.": "372",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0632785K",
-      "Nom": "BEAUSSEIN ERWAN",
-      "Club": "0961083",
-      "Ville": "SEES",
-      "S1": "560",
-      "S2": "546",
-      "S3": "543",
-      "Moy.": "549"
-    },
-    {
-      "Rang Nat.": "373",
+      "Rang Nat.": "381",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0735560X",
@@ -4872,7 +4976,7 @@
       "Moy.": "549"
     },
     {
-      "Rang Nat.": "374",
+      "Rang Nat.": "382",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0745364D",
@@ -4885,7 +4989,7 @@
       "Moy.": "549"
     },
     {
-      "Rang Nat.": "375",
+      "Rang Nat.": "383",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0983768N",
@@ -4898,7 +5002,20 @@
       "Moy.": "549"
     },
     {
-      "Rang Nat.": "376",
+      "Rang Nat.": "384",
+      "Rang Reg.": "29",
+      "Rang Dep.": "",
+      "Licence": "0818073K",
+      "Nom": "OBER ANTOINE",
+      "Club": "0667144",
+      "Ville": "HAGUENAU",
+      "S1": "551",
+      "S2": "548",
+      "S3": "0",
+      "Moy.": "549"
+    },
+    {
+      "Rang Nat.": "385",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0975906T",
@@ -4911,8 +5028,21 @@
       "Moy.": "549"
     },
     {
-      "Rang Nat.": "377",
-      "Rang Reg.": "29",
+      "Rang Nat.": "386",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0717732U",
+      "Nom": "SCHLEGEL QUENTIN",
+      "Club": "0335084",
+      "Ville": "LAILLE",
+      "S1": "554",
+      "S2": "547",
+      "S3": "547",
+      "Moy.": "549"
+    },
+    {
+      "Rang Nat.": "387",
+      "Rang Reg.": "30",
       "Rang Dep.": "6",
       "Licence": "0439509C",
       "Nom": "ALBRECHT MARC",
@@ -4924,7 +5054,7 @@
       "Moy.": "549"
     },
     {
-      "Rang Nat.": "378",
+      "Rang Nat.": "388",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0840410P",
@@ -4937,7 +5067,7 @@
       "Moy.": "549"
     },
     {
-      "Rang Nat.": "379",
+      "Rang Nat.": "389",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0980776L",
@@ -4950,20 +5080,7 @@
       "Moy.": "549"
     },
     {
-      "Rang Nat.": "380",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0940421X",
-      "Nom": "CHEVER LUCAS",
-      "Club": "0329051",
-      "Ville": "LANDIVISIAU",
-      "S1": "553",
-      "S2": "549",
-      "S3": "545",
-      "Moy.": "549"
-    },
-    {
-      "Rang Nat.": "381",
+      "Rang Nat.": "390",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0658296P",
@@ -4976,7 +5093,7 @@
       "Moy.": "549"
     },
     {
-      "Rang Nat.": "382",
+      "Rang Nat.": "391",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0818729Y",
@@ -4989,7 +5106,7 @@
       "Moy.": "549"
     },
     {
-      "Rang Nat.": "383",
+      "Rang Nat.": "392",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0929811P",
@@ -5002,7 +5119,7 @@
       "Moy.": "549"
     },
     {
-      "Rang Nat.": "384",
+      "Rang Nat.": "393",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0049621L",
@@ -5015,7 +5132,7 @@
       "Moy.": "548"
     },
     {
-      "Rang Nat.": "385",
+      "Rang Nat.": "394",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0968044X",
@@ -5028,7 +5145,7 @@
       "Moy.": "548"
     },
     {
-      "Rang Nat.": "386",
+      "Rang Nat.": "395",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0879773A",
@@ -5041,20 +5158,7 @@
       "Moy.": "548"
     },
     {
-      "Rang Nat.": "387",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0459705E",
-      "Nom": "DAHAIS KEVIN",
-      "Club": "1079186",
-      "Ville": "THOUARS",
-      "S1": "555",
-      "S2": "542",
-      "S3": "0",
-      "Moy.": "548"
-    },
-    {
-      "Rang Nat.": "388",
+      "Rang Nat.": "396",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0997767E",
@@ -5067,7 +5171,7 @@
       "Moy.": "548"
     },
     {
-      "Rang Nat.": "389",
+      "Rang Nat.": "397",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0428989T",
@@ -5080,7 +5184,20 @@
       "Moy.": "548"
     },
     {
-      "Rang Nat.": "390",
+      "Rang Nat.": "398",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0404385Z",
+      "Nom": "HAMON STEVE",
+      "Club": "1244036",
+      "Ville": "LA TURBALLE",
+      "S1": "554",
+      "S2": "547",
+      "S3": "544",
+      "Moy.": "548"
+    },
+    {
+      "Rang Nat.": "399",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0868938Y",
@@ -5093,7 +5210,7 @@
       "Moy.": "548"
     },
     {
-      "Rang Nat.": "391",
+      "Rang Nat.": "400",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0635357F",
@@ -5106,33 +5223,7 @@
       "Moy.": "548"
     },
     {
-      "Rang Nat.": "392",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0690919Z",
-      "Nom": "VERSARI ALEXIS",
-      "Club": "1086197",
-      "Ville": "LOUDUN",
-      "S1": "548",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "548"
-    },
-    {
-      "Rang Nat.": "393",
-      "Rang Reg.": "30",
-      "Rang Dep.": "",
-      "Licence": "0818073K",
-      "Nom": "OBER ANTOINE",
-      "Club": "0667144",
-      "Ville": "HAGUENAU",
-      "S1": "548",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "548"
-    },
-    {
-      "Rang Nat.": "394",
+      "Rang Nat.": "401",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0048808C",
@@ -5145,33 +5236,7 @@
       "Moy.": "548"
     },
     {
-      "Rang Nat.": "395",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "1037417J",
-      "Nom": "VERBIGUIE GUILLAUME",
-      "Club": "1249067",
-      "Ville": "MONTREUIL JUIGNE",
-      "S1": "548",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "548"
-    },
-    {
-      "Rang Nat.": "396",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0420296U",
-      "Nom": "BALY KEVIN",
-      "Club": "1130067",
-      "Ville": "SAINT GILLES",
-      "S1": "548",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "548"
-    },
-    {
-      "Rang Nat.": "397",
+      "Rang Nat.": "402",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0828093B",
@@ -5184,7 +5249,7 @@
       "Moy.": "548"
     },
     {
-      "Rang Nat.": "398",
+      "Rang Nat.": "403",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1057272A",
@@ -5197,7 +5262,7 @@
       "Moy.": "548"
     },
     {
-      "Rang Nat.": "399",
+      "Rang Nat.": "404",
       "Rang Reg.": "31",
       "Rang Dep.": "",
       "Licence": "1051560I",
@@ -5210,7 +5275,20 @@
       "Moy.": "548"
     },
     {
-      "Rang Nat.": "400",
+      "Rang Nat.": "405",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0690919Z",
+      "Nom": "VERSARI ALEXIS",
+      "Club": "1086197",
+      "Ville": "LOUDUN",
+      "S1": "548",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "548"
+    },
+    {
+      "Rang Nat.": "406",
       "Rang Reg.": "32",
       "Rang Dep.": "",
       "Licence": "0024238W",
@@ -5223,7 +5301,7 @@
       "Moy.": "547"
     },
     {
-      "Rang Nat.": "401",
+      "Rang Nat.": "407",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0041996Y",
@@ -5236,7 +5314,7 @@
       "Moy.": "547"
     },
     {
-      "Rang Nat.": "402",
+      "Rang Nat.": "408",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0972921Y",
@@ -5249,20 +5327,33 @@
       "Moy.": "547"
     },
     {
-      "Rang Nat.": "403",
+      "Rang Nat.": "409",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0809406P",
-      "Nom": "GRISEL THOMAS",
-      "Club": "0927031",
-      "Ville": "LES ANDELYS",
-      "S1": "547",
-      "S2": "547",
+      "Licence": "0700697C",
+      "Nom": "HAMARD ANTHONY",
+      "Club": "0961081",
+      "Ville": "BANVOU",
+      "S1": "553",
+      "S2": "541",
       "S3": "0",
       "Moy.": "547"
     },
     {
-      "Rang Nat.": "404",
+      "Rang Nat.": "410",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0420296U",
+      "Nom": "BALY KEVIN",
+      "Club": "1130067",
+      "Ville": "SAINT GILLES",
+      "S1": "548",
+      "S2": "546",
+      "S3": "0",
+      "Moy.": "547"
+    },
+    {
+      "Rang Nat.": "411",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0641248J",
@@ -5275,7 +5366,7 @@
       "Moy.": "547"
     },
     {
-      "Rang Nat.": "405",
+      "Rang Nat.": "412",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0684937X",
@@ -5288,7 +5379,7 @@
       "Moy.": "546"
     },
     {
-      "Rang Nat.": "406",
+      "Rang Nat.": "413",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0935824A",
@@ -5301,7 +5392,33 @@
       "Moy.": "546"
     },
     {
-      "Rang Nat.": "407",
+      "Rang Nat.": "414",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0062545J",
+      "Nom": "BRUIET RAYHANN",
+      "Club": "0702027",
+      "Ville": "LA FERE",
+      "S1": "555",
+      "S2": "543",
+      "S3": "541",
+      "Moy.": "546"
+    },
+    {
+      "Rang Nat.": "415",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1037279B",
+      "Nom": "DE JOUX ALAN",
+      "Club": "1285113",
+      "Ville": "LA GARNACHE",
+      "S1": "561",
+      "S2": "544",
+      "S3": "533",
+      "Moy.": "546"
+    },
+    {
+      "Rang Nat.": "416",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0882135T",
@@ -5314,7 +5431,7 @@
       "Moy.": "546"
     },
     {
-      "Rang Nat.": "408",
+      "Rang Nat.": "417",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0755734A",
@@ -5327,33 +5444,20 @@
       "Moy.": "546"
     },
     {
-      "Rang Nat.": "409",
+      "Rang Nat.": "418",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0000553B",
-      "Nom": "PINARDON JEAN THOMAS",
-      "Club": "1033111",
-      "Ville": "MERIGNAC",
-      "S1": "547",
-      "S2": "546",
-      "S3": "545",
-      "Moy.": "546"
-    },
-    {
-      "Rang Nat.": "410",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0756146Y",
-      "Nom": "GELEE THOMAS",
-      "Club": "0762263",
-      "Ville": "BERCK SUR MER",
+      "Licence": "0708581X",
+      "Nom": "VERDIER GUILLAUME",
+      "Club": "0428023",
+      "Ville": "CHARTRES",
       "S1": "546",
       "S2": "0",
       "S3": "0",
       "Moy.": "546"
     },
     {
-      "Rang Nat.": "411",
+      "Rang Nat.": "419",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0629548S",
@@ -5366,7 +5470,20 @@
       "Moy.": "546"
     },
     {
-      "Rang Nat.": "412",
+      "Rang Nat.": "420",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0756146Y",
+      "Nom": "GELEE THOMAS",
+      "Club": "0762263",
+      "Ville": "BERCK SUR MER",
+      "S1": "546",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "546"
+    },
+    {
+      "Rang Nat.": "421",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0352078U",
@@ -5379,7 +5496,7 @@
       "Moy.": "545"
     },
     {
-      "Rang Nat.": "413",
+      "Rang Nat.": "422",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0457535W",
@@ -5392,7 +5509,7 @@
       "Moy.": "545"
     },
     {
-      "Rang Nat.": "414",
+      "Rang Nat.": "423",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0793970L",
@@ -5405,332 +5522,7 @@
       "Moy.": "545"
     },
     {
-      "Rang Nat.": "415",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0717732U",
-      "Nom": "SCHLEGEL QUENTIN",
-      "Club": "0335084",
-      "Ville": "LAILLE",
-      "S1": "554",
-      "S2": "547",
-      "S3": "535",
-      "Moy.": "545"
-    },
-    {
-      "Rang Nat.": "416",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0666287A",
-      "Nom": "LEVET CHARLY",
-      "Club": "0101012",
-      "Ville": "BOURG EN BRESSE",
-      "S1": "545",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "545"
-    },
-    {
-      "Rang Nat.": "417",
-      "Rang Reg.": "33",
-      "Rang Dep.": "",
-      "Licence": "0875229L",
-      "Nom": "KRAFFT ANTHONY",
-      "Club": "0668211",
-      "Ville": "ROSERAIE",
-      "S1": "545",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "545"
-    },
-    {
-      "Rang Nat.": "418",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0731142V",
-      "Nom": "GASSIER REMI",
-      "Club": "1313082",
-      "Ville": "VENTABREN",
-      "S1": "551",
-      "S2": "548",
-      "S3": "535",
-      "Moy.": "544"
-    },
-    {
-      "Rang Nat.": "419",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0874210D",
-      "Nom": "LIMARE JEREMY",
-      "Club": "0976117",
-      "Ville": "BEUZEVILLE LA GRENIER",
-      "S1": "549",
-      "S2": "540",
-      "S3": "0",
-      "Moy.": "544"
-    },
-    {
-      "Rang Nat.": "420",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0939028H",
-      "Nom": "FOLLET CLEMENT",
-      "Club": "1017026",
-      "Ville": "ROCHEFORT SUR MER",
-      "S1": "552",
-      "S2": "544",
-      "S3": "537",
-      "Moy.": "544"
-    },
-    {
-      "Rang Nat.": "421",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0062545J",
-      "Nom": "BRUIET RAYHANN",
-      "Club": "0702027",
-      "Ville": "LA FERE",
-      "S1": "555",
-      "S2": "543",
-      "S3": "534",
-      "Moy.": "544"
-    },
-    {
-      "Rang Nat.": "422",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0946511S",
-      "Nom": "PRIN THOMAS",
-      "Club": "0445130",
-      "Ville": "COURTENAY",
-      "S1": "548",
-      "S2": "540",
-      "S3": "0",
-      "Moy.": "544"
-    },
-    {
-      "Rang Nat.": "423",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0665841R",
-      "Nom": "TETELIN THOMAS",
-      "Club": "1047140",
-      "Ville": "AIGUILLON",
-      "S1": "544",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "544"
-    },
-    {
       "Rang Nat.": "424",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0960610S",
-      "Nom": "JOANNON LOIC",
-      "Club": "0169202",
-      "Ville": "ST SYMPHORIEN SUR COISE",
-      "S1": "544",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "544"
-    },
-    {
-      "Rang Nat.": "425",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "1051929N",
-      "Nom": "CATHELIN MATHIAS",
-      "Club": "0289107",
-      "Ville": "BRIENON/ARMANCON",
-      "S1": "550",
-      "S2": "537",
-      "S3": "0",
-      "Moy.": "543"
-    },
-    {
-      "Rang Nat.": "426",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "1075661H",
-      "Nom": "LARCHER JÉRÈMY",
-      "Club": "0976141",
-      "Ville": "COMPAGNIE DE GAILLEFONTAINE",
-      "S1": "550",
-      "S2": "548",
-      "S3": "532",
-      "Moy.": "543"
-    },
-    {
-      "Rang Nat.": "427",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0715735Y",
-      "Nom": "BLANC MAXIME",
-      "Club": "0239045",
-      "Ville": "ST LUPICIN",
-      "S1": "552",
-      "S2": "534",
-      "S3": "0",
-      "Moy.": "543"
-    },
-    {
-      "Rang Nat.": "428",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0691380A",
-      "Nom": "BOURGEOIS DAVID",
-      "Club": "0894266",
-      "Ville": "IVRY SUR SEINE",
-      "S1": "549",
-      "S2": "540",
-      "S3": "540",
-      "Moy.": "543"
-    },
-    {
-      "Rang Nat.": "429",
-      "Rang Reg.": "35",
-      "Rang Dep.": "",
-      "Licence": "0012367T",
-      "Nom": "AITOUARAB MEHDI",
-      "Club": "0668183",
-      "Ville": "MULHOUSE STAM",
-      "S1": "543",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "543"
-    },
-    {
-      "Rang Nat.": "430",
-      "Rang Reg.": "34",
-      "Rang Dep.": "",
-      "Licence": "1035905F",
-      "Nom": "REICHENBACH GUILLAUME",
-      "Club": "0667158",
-      "Ville": "BRUMATH",
-      "S1": "543",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "543"
-    },
-    {
-      "Rang Nat.": "431",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0443158U",
-      "Nom": "VIDAL ANTHONY",
-      "Club": "0878134",
-      "Ville": "VILLEPREUX",
-      "S1": "543",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "543"
-    },
-    {
-      "Rang Nat.": "432",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0705070F",
-      "Nom": "FRANCOIS MICHEL",
-      "Club": "0270061",
-      "Ville": "GRAY",
-      "S1": "543",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "543"
-    },
-    {
-      "Rang Nat.": "433",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "1082896O",
-      "Nom": "BECERRA JÉRÉMY",
-      "Club": "0101010",
-      "Ville": "BEYNOST",
-      "S1": "547",
-      "S2": "543",
-      "S3": "538",
-      "Moy.": "542"
-    },
-    {
-      "Rang Nat.": "434",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "1032235B",
-      "Nom": "BORG CYRIL",
-      "Club": "0894252",
-      "Ville": "L'HAY LES ROSES",
-      "S1": "546",
-      "S2": "544",
-      "S3": "538",
-      "Moy.": "542"
-    },
-    {
-      "Rang Nat.": "435",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "1059735T",
-      "Nom": "BONNAY CYRILLE",
-      "Club": "0169194",
-      "Ville": "CORBAS",
-      "S1": "548",
-      "S2": "541",
-      "S3": "538",
-      "Moy.": "542"
-    },
-    {
-      "Rang Nat.": "436",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0977647K",
-      "Nom": "TRICOT HUGO",
-      "Club": "1086193",
-      "Ville": "LENCLOITRE",
-      "S1": "542",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "542"
-    },
-    {
-      "Rang Nat.": "437",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0681829U",
-      "Nom": "BETTON VINCENT",
-      "Club": "1017020",
-      "Ville": "PERIGNY",
-      "S1": "542",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "542"
-    },
-    {
-      "Rang Nat.": "438",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0822650K",
-      "Nom": "DOFFIN CYRIL",
-      "Club": "1017032",
-      "Ville": "SAINT MARTIN DE RE",
-      "S1": "542",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "542"
-    },
-    {
-      "Rang Nat.": "439",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0905104J",
-      "Nom": "SAUVAGE LYAM",
-      "Club": "0893242",
-      "Ville": "AULNAY SOUS BOIS",
-      "S1": "548",
-      "S2": "540",
-      "S3": "537",
-      "Moy.": "541"
-    },
-    {
-      "Rang Nat.": "440",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0999317P",
@@ -5743,7 +5535,384 @@
       "Moy.": "545"
     },
     {
+      "Rang Nat.": "425",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1051929N",
+      "Nom": "CATHELIN MATHIAS",
+      "Club": "0289107",
+      "Ville": "BRIENON/ARMANCON",
+      "S1": "550",
+      "S2": "548",
+      "S3": "537",
+      "Moy.": "545"
+    },
+    {
+      "Rang Nat.": "426",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0839269Z",
+      "Nom": "RYCKBOSCH FRANCOIS",
+      "Club": "1064173",
+      "Ville": "URRUGNE",
+      "S1": "550",
+      "S2": "540",
+      "S3": "0",
+      "Moy.": "545"
+    },
+    {
+      "Rang Nat.": "427",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0740337P",
+      "Nom": "HALLOY GUILLAUME",
+      "Club": "0892208",
+      "Ville": "CHATENAY MALABRY",
+      "S1": "549",
+      "S2": "545",
+      "S3": "541",
+      "Moy.": "545"
+    },
+    {
+      "Rang Nat.": "428",
+      "Rang Reg.": "33",
+      "Rang Dep.": "",
+      "Licence": "0875229L",
+      "Nom": "KRAFFT ANTHONY",
+      "Club": "0668211",
+      "Ville": "ROSERAIE",
+      "S1": "545",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "545"
+    },
+    {
+      "Rang Nat.": "429",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0666287A",
+      "Nom": "LEVET CHARLY",
+      "Club": "0101012",
+      "Ville": "BOURG EN BRESSE",
+      "S1": "545",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "545"
+    },
+    {
+      "Rang Nat.": "430",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0731142V",
+      "Nom": "GASSIER REMI",
+      "Club": "1313082",
+      "Ville": "VENTABREN",
+      "S1": "551",
+      "S2": "548",
+      "S3": "535",
+      "Moy.": "544"
+    },
+    {
+      "Rang Nat.": "431",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0809406P",
+      "Nom": "GRISEL THOMAS",
+      "Club": "0927031",
+      "Ville": "LES ANDELYS",
+      "S1": "547",
+      "S2": "547",
+      "S3": "540",
+      "Moy.": "544"
+    },
+    {
+      "Rang Nat.": "432",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0874210D",
+      "Nom": "LIMARE JEREMY",
+      "Club": "0976117",
+      "Ville": "BEUZEVILLE LA GRENIER",
+      "S1": "549",
+      "S2": "540",
+      "S3": "0",
+      "Moy.": "544"
+    },
+    {
+      "Rang Nat.": "433",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0939028H",
+      "Nom": "FOLLET CLEMENT",
+      "Club": "1017026",
+      "Ville": "ROCHEFORT SUR MER",
+      "S1": "552",
+      "S2": "544",
+      "S3": "537",
+      "Moy.": "544"
+    },
+    {
+      "Rang Nat.": "434",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0459705E",
+      "Nom": "DAHAIS KEVIN",
+      "Club": "1079186",
+      "Ville": "THOUARS",
+      "S1": "555",
+      "S2": "542",
+      "S3": "535",
+      "Moy.": "544"
+    },
+    {
+      "Rang Nat.": "435",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0946511S",
+      "Nom": "PRIN THOMAS",
+      "Club": "0445130",
+      "Ville": "COURTENAY",
+      "S1": "548",
+      "S2": "540",
+      "S3": "0",
+      "Moy.": "544"
+    },
+    {
+      "Rang Nat.": "436",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1037417J",
+      "Nom": "VERBIGUIE GUILLAUME",
+      "Club": "1249067",
+      "Ville": "MONTREUIL JUIGNE",
+      "S1": "548",
+      "S2": "540",
+      "S3": "0",
+      "Moy.": "544"
+    },
+    {
+      "Rang Nat.": "437",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0665841R",
+      "Nom": "TETELIN THOMAS",
+      "Club": "1047140",
+      "Ville": "AIGUILLON",
+      "S1": "544",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "544"
+    },
+    {
+      "Rang Nat.": "438",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0960610S",
+      "Nom": "JOANNON LOIC",
+      "Club": "0169202",
+      "Ville": "ST SYMPHORIEN SUR COISE",
+      "S1": "544",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "544"
+    },
+    {
+      "Rang Nat.": "439",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0691380A",
+      "Nom": "BOURGEOIS DAVID",
+      "Club": "0894266",
+      "Ville": "IVRY SUR SEINE",
+      "S1": "549",
+      "S2": "542",
+      "S3": "540",
+      "Moy.": "543"
+    },
+    {
+      "Rang Nat.": "440",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0731732L",
+      "Nom": "BOUCLET GUILLAUME",
+      "Club": "0950054",
+      "Ville": "BREHAL",
+      "S1": "547",
+      "S2": "545",
+      "S3": "539",
+      "Moy.": "543"
+    },
+    {
       "Rang Nat.": "441",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1075661H",
+      "Nom": "LARCHER JÉRÈMY",
+      "Club": "0976141",
+      "Ville": "COMPAGNIE DE GAILLEFONTAINE",
+      "S1": "550",
+      "S2": "548",
+      "S3": "532",
+      "Moy.": "543"
+    },
+    {
+      "Rang Nat.": "442",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0715735Y",
+      "Nom": "BLANC MAXIME",
+      "Club": "0239045",
+      "Ville": "ST LUPICIN",
+      "S1": "552",
+      "S2": "534",
+      "S3": "0",
+      "Moy.": "543"
+    },
+    {
+      "Rang Nat.": "443",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0443158U",
+      "Nom": "VIDAL ANTHONY",
+      "Club": "0878134",
+      "Ville": "VILLEPREUX",
+      "S1": "543",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "543"
+    },
+    {
+      "Rang Nat.": "444",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0705070F",
+      "Nom": "FRANCOIS MICHEL",
+      "Club": "0270061",
+      "Ville": "GRAY",
+      "S1": "543",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "543"
+    },
+    {
+      "Rang Nat.": "445",
+      "Rang Reg.": "35",
+      "Rang Dep.": "",
+      "Licence": "0012367T",
+      "Nom": "AITOUARAB MEHDI",
+      "Club": "0668183",
+      "Ville": "MULHOUSE STAM",
+      "S1": "543",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "543"
+    },
+    {
+      "Rang Nat.": "446",
+      "Rang Reg.": "34",
+      "Rang Dep.": "",
+      "Licence": "1035905F",
+      "Nom": "REICHENBACH GUILLAUME",
+      "Club": "0667158",
+      "Ville": "BRUMATH",
+      "S1": "543",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "543"
+    },
+    {
+      "Rang Nat.": "447",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1082896O",
+      "Nom": "BECERRA JÉRÉMY",
+      "Club": "0101010",
+      "Ville": "BEYNOST",
+      "S1": "547",
+      "S2": "543",
+      "S3": "538",
+      "Moy.": "542"
+    },
+    {
+      "Rang Nat.": "448",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1032235B",
+      "Nom": "BORG CYRIL",
+      "Club": "0894252",
+      "Ville": "L'HAY LES ROSES",
+      "S1": "546",
+      "S2": "544",
+      "S3": "538",
+      "Moy.": "542"
+    },
+    {
+      "Rang Nat.": "449",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1059735T",
+      "Nom": "BONNAY CYRILLE",
+      "Club": "0169194",
+      "Ville": "CORBAS",
+      "S1": "548",
+      "S2": "541",
+      "S3": "538",
+      "Moy.": "542"
+    },
+    {
+      "Rang Nat.": "450",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0681829U",
+      "Nom": "BETTON VINCENT",
+      "Club": "1017020",
+      "Ville": "PERIGNY",
+      "S1": "542",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "542"
+    },
+    {
+      "Rang Nat.": "451",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0822650K",
+      "Nom": "DOFFIN CYRIL",
+      "Club": "1017032",
+      "Ville": "SAINT MARTIN DE RE",
+      "S1": "542",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "542"
+    },
+    {
+      "Rang Nat.": "452",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0977647K",
+      "Nom": "TRICOT HUGO",
+      "Club": "1086193",
+      "Ville": "LENCLOITRE",
+      "S1": "542",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "542"
+    },
+    {
+      "Rang Nat.": "453",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0905104J",
+      "Nom": "SAUVAGE LYAM",
+      "Club": "0893242",
+      "Ville": "AULNAY SOUS BOIS",
+      "S1": "548",
+      "S2": "540",
+      "S3": "537",
+      "Moy.": "541"
+    },
+    {
+      "Rang Nat.": "454",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0769022U",
@@ -5756,7 +5925,20 @@
       "Moy.": "541"
     },
     {
-      "Rang Nat.": "442",
+      "Rang Nat.": "455",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0004312M",
+      "Nom": "VAILLANT JEAN CHARLES",
+      "Club": "0950072",
+      "Ville": "CHERBOURG EN COTENTIN",
+      "S1": "551",
+      "S2": "546",
+      "S3": "526",
+      "Moy.": "541"
+    },
+    {
+      "Rang Nat.": "456",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1019159D",
@@ -5769,7 +5951,7 @@
       "Moy.": "541"
     },
     {
-      "Rang Nat.": "443",
+      "Rang Nat.": "457",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0974881D",
@@ -5782,7 +5964,7 @@
       "Moy.": "541"
     },
     {
-      "Rang Nat.": "444",
+      "Rang Nat.": "458",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0750642R",
@@ -5795,7 +5977,7 @@
       "Moy.": "540"
     },
     {
-      "Rang Nat.": "445",
+      "Rang Nat.": "459",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0931583R",
@@ -5808,7 +5990,7 @@
       "Moy.": "540"
     },
     {
-      "Rang Nat.": "446",
+      "Rang Nat.": "460",
       "Rang Reg.": "36",
       "Rang Dep.": "",
       "Licence": "0017461E",
@@ -5821,7 +6003,7 @@
       "Moy.": "540"
     },
     {
-      "Rang Nat.": "447",
+      "Rang Nat.": "461",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1017006I",
@@ -5834,7 +6016,7 @@
       "Moy.": "540"
     },
     {
-      "Rang Nat.": "448",
+      "Rang Nat.": "462",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0792968X",
@@ -5847,20 +6029,7 @@
       "Moy.": "540"
     },
     {
-      "Rang Nat.": "449",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0731732L",
-      "Nom": "BOUCLET GUILLAUME",
-      "Club": "0950054",
-      "Ville": "BREHAL",
-      "S1": "547",
-      "S2": "539",
-      "S3": "535",
-      "Moy.": "540"
-    },
-    {
-      "Rang Nat.": "450",
+      "Rang Nat.": "463",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1025381L",
@@ -5873,7 +6042,7 @@
       "Moy.": "540"
     },
     {
-      "Rang Nat.": "451",
+      "Rang Nat.": "464",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0871436N",
@@ -5886,20 +6055,7 @@
       "Moy.": "540"
     },
     {
-      "Rang Nat.": "452",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0839269Z",
-      "Nom": "RYCKBOSCH FRANCOIS",
-      "Club": "1064173",
-      "Ville": "URRUGNE",
-      "S1": "540",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "540"
-    },
-    {
-      "Rang Nat.": "453",
+      "Rang Nat.": "465",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0718218X",
@@ -5912,7 +6068,7 @@
       "Moy.": "539"
     },
     {
-      "Rang Nat.": "454",
+      "Rang Nat.": "466",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0447506V",
@@ -5925,7 +6081,7 @@
       "Moy.": "539"
     },
     {
-      "Rang Nat.": "455",
+      "Rang Nat.": "467",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0778970G",
@@ -5938,33 +6094,20 @@
       "Moy.": "538"
     },
     {
-      "Rang Nat.": "456",
+      "Rang Nat.": "468",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0004312M",
-      "Nom": "VAILLANT JEAN CHARLES",
-      "Club": "0950072",
-      "Ville": "CHERBOURG EN COTENTIN",
-      "S1": "551",
-      "S2": "526",
-      "S3": "0",
+      "Licence": "0864768R",
+      "Nom": "DUHAZE THIBAUT",
+      "Club": "0927044",
+      "Ville": "THUIT SIGNOL",
+      "S1": "544",
+      "S2": "540",
+      "S3": "530",
       "Moy.": "538"
     },
     {
-      "Rang Nat.": "457",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0740337P",
-      "Nom": "HALLOY GUILLAUME",
-      "Club": "0892208",
-      "Ville": "CHATENAY MALABRY",
-      "S1": "545",
-      "S2": "541",
-      "S3": "528",
-      "Moy.": "538"
-    },
-    {
-      "Rang Nat.": "458",
+      "Rang Nat.": "469",
       "Rang Reg.": "37",
       "Rang Dep.": "",
       "Licence": "0933879L",
@@ -5977,7 +6120,7 @@
       "Moy.": "538"
     },
     {
-      "Rang Nat.": "459",
+      "Rang Nat.": "470",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0767343U",
@@ -5990,20 +6133,20 @@
       "Moy.": "538"
     },
     {
-      "Rang Nat.": "460",
+      "Rang Nat.": "471",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0438971T",
-      "Nom": "ACAS LOIC",
-      "Club": "0895281",
-      "Ville": "ST BRICE SOUS FORET",
-      "S1": "543",
-      "S2": "531",
-      "S3": "0",
+      "Licence": "0848699Z",
+      "Nom": "NICOLLE ERWAN",
+      "Club": "0950069",
+      "Ville": "ST LO",
+      "S1": "540",
+      "S2": "537",
+      "S3": "534",
       "Moy.": "537"
     },
     {
-      "Rang Nat.": "461",
+      "Rang Nat.": "472",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1028131F",
@@ -6016,7 +6159,7 @@
       "Moy.": "537"
     },
     {
-      "Rang Nat.": "462",
+      "Rang Nat.": "473",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0723750K",
@@ -6029,7 +6172,7 @@
       "Moy.": "537"
     },
     {
-      "Rang Nat.": "463",
+      "Rang Nat.": "474",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0943601D",
@@ -6042,33 +6185,7 @@
       "Moy.": "536"
     },
     {
-      "Rang Nat.": "464",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0867466Y",
-      "Nom": "LEFORT GABRIEL",
-      "Club": "1249050",
-      "Ville": "CHOLET TAC",
-      "S1": "537",
-      "S2": "536",
-      "S3": "0",
-      "Moy.": "536"
-    },
-    {
-      "Rang Nat.": "465",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0864768R",
-      "Nom": "DUHAZE THIBAUT",
-      "Club": "0927044",
-      "Ville": "THUIT SIGNOL",
-      "S1": "544",
-      "S2": "540",
-      "S3": "525",
-      "Moy.": "536"
-    },
-    {
-      "Rang Nat.": "466",
+      "Rang Nat.": "475",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1077610G",
@@ -6081,7 +6198,7 @@
       "Moy.": "536"
     },
     {
-      "Rang Nat.": "467",
+      "Rang Nat.": "476",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1041352S",
@@ -6094,20 +6211,7 @@
       "Moy.": "536"
     },
     {
-      "Rang Nat.": "468",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0848699Z",
-      "Nom": "NICOLLE ERWAN",
-      "Club": "0950069",
-      "Ville": "ST LO",
-      "S1": "540",
-      "S2": "534",
-      "S3": "533",
-      "Moy.": "535"
-    },
-    {
-      "Rang Nat.": "469",
+      "Rang Nat.": "477",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0771430L",
@@ -6120,7 +6224,7 @@
       "Moy.": "535"
     },
     {
-      "Rang Nat.": "470",
+      "Rang Nat.": "478",
       "Rang Reg.": "38",
       "Rang Dep.": "7",
       "Licence": "0951742C",
@@ -6133,7 +6237,7 @@
       "Moy.": "535"
     },
     {
-      "Rang Nat.": "471",
+      "Rang Nat.": "479",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0637232U",
@@ -6146,7 +6250,7 @@
       "Moy.": "535"
     },
     {
-      "Rang Nat.": "472",
+      "Rang Nat.": "480",
       "Rang Reg.": "39",
       "Rang Dep.": "8",
       "Licence": "0975195V",
@@ -6159,7 +6263,7 @@
       "Moy.": "534"
     },
     {
-      "Rang Nat.": "473",
+      "Rang Nat.": "481",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0452913X",
@@ -6172,7 +6276,7 @@
       "Moy.": "534"
     },
     {
-      "Rang Nat.": "474",
+      "Rang Nat.": "482",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1066332M",
@@ -6185,46 +6289,7 @@
       "Moy.": "534"
     },
     {
-      "Rang Nat.": "475",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "1028379T",
-      "Nom": "HUANG ZEHUAN",
-      "Club": "0875022",
-      "Ville": "PARIS TROIS LYS",
-      "S1": "534",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "534"
-    },
-    {
-      "Rang Nat.": "476",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0740358M",
-      "Nom": "LOVE JULIEN",
-      "Club": "0221017",
-      "Ville": "SAINT APOLLINAIRE",
-      "S1": "534",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "534"
-    },
-    {
-      "Rang Nat.": "477",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0808198B",
-      "Nom": "ROBLET LUKE",
-      "Club": "0221014",
-      "Ville": "DIJON",
-      "S1": "534",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "534"
-    },
-    {
-      "Rang Nat.": "478",
+      "Rang Nat.": "483",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1055216Y",
@@ -6237,7 +6302,59 @@
       "Moy.": "534"
     },
     {
-      "Rang Nat.": "479",
+      "Rang Nat.": "484",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0808198B",
+      "Nom": "ROBLET LUKE",
+      "Club": "0221014",
+      "Ville": "DIJON",
+      "S1": "534",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "534"
+    },
+    {
+      "Rang Nat.": "485",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1028379T",
+      "Nom": "HUANG ZEHUAN",
+      "Club": "0875022",
+      "Ville": "PARIS TROIS LYS",
+      "S1": "534",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "534"
+    },
+    {
+      "Rang Nat.": "486",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0740358M",
+      "Nom": "LOVE JULIEN",
+      "Club": "0221017",
+      "Ville": "SAINT APOLLINAIRE",
+      "S1": "534",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "534"
+    },
+    {
+      "Rang Nat.": "487",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0760988L",
+      "Nom": "PANNEAU BENOIT",
+      "Club": "0322001",
+      "Ville": "SAINT AGATHON",
+      "S1": "545",
+      "S2": "533",
+      "S3": "521",
+      "Moy.": "533"
+    },
+    {
+      "Rang Nat.": "488",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0792170E",
@@ -6250,20 +6367,7 @@
       "Moy.": "533"
     },
     {
-      "Rang Nat.": "480",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0059009R",
-      "Nom": "MARIETTE VALENTIN",
-      "Club": "0892199",
-      "Ville": "SURESNES",
-      "S1": "533",
-      "S2": "514",
-      "S3": "0",
-      "Moy.": "523"
-    },
-    {
-      "Rang Nat.": "481",
+      "Rang Nat.": "489",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0622555R",
@@ -6276,7 +6380,46 @@
       "Moy.": "533"
     },
     {
-      "Rang Nat.": "482",
+      "Rang Nat.": "490",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0387258H",
+      "Nom": "MAILHES-ZORZER FREDERIC",
+      "Club": "1033081",
+      "Ville": "CADILLAC",
+      "S1": "533",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "533"
+    },
+    {
+      "Rang Nat.": "491",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0868922F",
+      "Nom": "HUBERT VINCENT",
+      "Club": "0169190",
+      "Ville": "LISSIEU",
+      "S1": "535",
+      "S2": "532",
+      "S3": "530",
+      "Moy.": "532"
+    },
+    {
+      "Rang Nat.": "492",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0783534T",
+      "Nom": "CARDON CORENTIN",
+      "Club": "0762268",
+      "Ville": "OIGNIES",
+      "S1": "532",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "532"
+    },
+    {
+      "Rang Nat.": "493",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1049710E",
@@ -6289,7 +6432,7 @@
       "Moy.": "531"
     },
     {
-      "Rang Nat.": "483",
+      "Rang Nat.": "494",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0963243D",
@@ -6302,20 +6445,7 @@
       "Moy.": "531"
     },
     {
-      "Rang Nat.": "484",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0868922F",
-      "Nom": "HUBERT VINCENT",
-      "Club": "0169190",
-      "Ville": "LISSIEU",
-      "S1": "535",
-      "S2": "530",
-      "S3": "530",
-      "Moy.": "531"
-    },
-    {
-      "Rang Nat.": "485",
+      "Rang Nat.": "495",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1003508E",
@@ -6328,7 +6458,20 @@
       "Moy.": "530"
     },
     {
-      "Rang Nat.": "486",
+      "Rang Nat.": "496",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1048241R",
+      "Nom": "QUELEN-DOUGUET DENIS",
+      "Club": "0329051",
+      "Ville": "LANDIVISIAU",
+      "S1": "529",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "529"
+    },
+    {
+      "Rang Nat.": "497",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0036428W",
@@ -6341,7 +6484,7 @@
       "Moy.": "528"
     },
     {
-      "Rang Nat.": "487",
+      "Rang Nat.": "498",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1044820C",
@@ -6354,20 +6497,7 @@
       "Moy.": "528"
     },
     {
-      "Rang Nat.": "488",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0760988L",
-      "Nom": "PANNEAU BENOIT",
-      "Club": "0322001",
-      "Ville": "SAINT AGATHON",
-      "S1": "545",
-      "S2": "521",
-      "S3": "518",
-      "Moy.": "528"
-    },
-    {
-      "Rang Nat.": "489",
+      "Rang Nat.": "499",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1022692A",
@@ -6380,7 +6510,33 @@
       "Moy.": "528"
     },
     {
-      "Rang Nat.": "490",
+      "Rang Nat.": "500",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0438971T",
+      "Nom": "ACAS LOIC",
+      "Club": "0895281",
+      "Ville": "ST BRICE SOUS FORET",
+      "S1": "543",
+      "S2": "531",
+      "S3": "509",
+      "Moy.": "527"
+    },
+    {
+      "Rang Nat.": "501",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0739283U",
+      "Nom": "DUHAMEL PIERRE ALEXANDRE",
+      "Club": "0950068",
+      "Ville": "ST HILAIRE DU HARCOUET",
+      "S1": "541",
+      "S2": "536",
+      "S3": "506",
+      "Moy.": "527"
+    },
+    {
+      "Rang Nat.": "502",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0600224T",
@@ -6393,7 +6549,7 @@
       "Moy.": "527"
     },
     {
-      "Rang Nat.": "491",
+      "Rang Nat.": "503",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0630620G",
@@ -6406,7 +6562,7 @@
       "Moy.": "527"
     },
     {
-      "Rang Nat.": "492",
+      "Rang Nat.": "504",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1001330K",
@@ -6419,7 +6575,7 @@
       "Moy.": "526"
     },
     {
-      "Rang Nat.": "493",
+      "Rang Nat.": "505",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1006236C",
@@ -6432,7 +6588,7 @@
       "Moy.": "526"
     },
     {
-      "Rang Nat.": "494",
+      "Rang Nat.": "506",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0758239Y",
@@ -6445,7 +6601,7 @@
       "Moy.": "526"
     },
     {
-      "Rang Nat.": "495",
+      "Rang Nat.": "507",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0752657F",
@@ -6458,7 +6614,7 @@
       "Moy.": "524"
     },
     {
-      "Rang Nat.": "496",
+      "Rang Nat.": "508",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1073802U",
@@ -6471,7 +6627,7 @@
       "Moy.": "524"
     },
     {
-      "Rang Nat.": "497",
+      "Rang Nat.": "509",
       "Rang Reg.": "40",
       "Rang Dep.": "",
       "Licence": "0888791C",
@@ -6484,7 +6640,7 @@
       "Moy.": "524"
     },
     {
-      "Rang Nat.": "498",
+      "Rang Nat.": "510",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0739763R",
@@ -6497,7 +6653,7 @@
       "Moy.": "524"
     },
     {
-      "Rang Nat.": "499",
+      "Rang Nat.": "511",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0970357L",
@@ -6510,33 +6666,20 @@
       "Moy.": "523"
     },
     {
-      "Rang Nat.": "500",
+      "Rang Nat.": "512",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0739283U",
-      "Nom": "DUHAMEL PIERRE ALEXANDRE",
-      "Club": "0950068",
-      "Ville": "ST HILAIRE DU HARCOUET",
-      "S1": "541",
-      "S2": "506",
+      "Licence": "0059009R",
+      "Nom": "MARIETTE VALENTIN",
+      "Club": "0892199",
+      "Ville": "SURESNES",
+      "S1": "533",
+      "S2": "514",
       "S3": "0",
       "Moy.": "523"
     },
     {
-      "Rang Nat.": "501",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "1020427X",
-      "Nom": "BELMAHDI HAMID",
-      "Club": "0892209",
-      "Ville": "VILLENEUVE LA GARENNE",
-      "S1": "523",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "523"
-    },
-    {
-      "Rang Nat.": "502",
+      "Rang Nat.": "513",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1022240Q",
@@ -6549,7 +6692,7 @@
       "Moy.": "522"
     },
     {
-      "Rang Nat.": "503",
+      "Rang Nat.": "514",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0987815M",
@@ -6562,7 +6705,7 @@
       "Moy.": "522"
     },
     {
-      "Rang Nat.": "504",
+      "Rang Nat.": "515",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0458803Z",
@@ -6575,7 +6718,20 @@
       "Moy.": "522"
     },
     {
-      "Rang Nat.": "505",
+      "Rang Nat.": "516",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0867466Y",
+      "Nom": "LEFORT GABRIEL",
+      "Club": "1249050",
+      "Ville": "CHOLET TAC",
+      "S1": "537",
+      "S2": "536",
+      "S3": "492",
+      "Moy.": "521"
+    },
+    {
+      "Rang Nat.": "517",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0786502U",
@@ -6588,7 +6744,7 @@
       "Moy.": "521"
     },
     {
-      "Rang Nat.": "506",
+      "Rang Nat.": "518",
       "Rang Reg.": "41",
       "Rang Dep.": "9",
       "Licence": "0425936Z",
@@ -6601,7 +6757,7 @@
       "Moy.": "521"
     },
     {
-      "Rang Nat.": "507",
+      "Rang Nat.": "519",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0864219U",
@@ -6614,7 +6770,7 @@
       "Moy.": "521"
     },
     {
-      "Rang Nat.": "508",
+      "Rang Nat.": "520",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0914167K",
@@ -6627,7 +6783,7 @@
       "Moy.": "521"
     },
     {
-      "Rang Nat.": "509",
+      "Rang Nat.": "521",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0881379W",
@@ -6640,7 +6796,7 @@
       "Moy.": "521"
     },
     {
-      "Rang Nat.": "510",
+      "Rang Nat.": "522",
       "Rang Reg.": "42",
       "Rang Dep.": "",
       "Licence": "0714259U",
@@ -6653,7 +6809,7 @@
       "Moy.": "521"
     },
     {
-      "Rang Nat.": "511",
+      "Rang Nat.": "523",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0459147Y",
@@ -6666,7 +6822,7 @@
       "Moy.": "521"
     },
     {
-      "Rang Nat.": "512",
+      "Rang Nat.": "524",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0433706V",
@@ -6679,7 +6835,46 @@
       "Moy.": "521"
     },
     {
-      "Rang Nat.": "513",
+      "Rang Nat.": "525",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0631554X",
+      "Nom": "BLAIS CEDRIC",
+      "Club": "1384139",
+      "Ville": "L'ISLE SUR LA SORGUE",
+      "S1": "523",
+      "S2": "522",
+      "S3": "514",
+      "Moy.": "519"
+    },
+    {
+      "Rang Nat.": "526",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1020427X",
+      "Nom": "BELMAHDI HAMID",
+      "Club": "0892209",
+      "Ville": "VILLENEUVE LA GARENNE",
+      "S1": "523",
+      "S2": "515",
+      "S3": "0",
+      "Moy.": "519"
+    },
+    {
+      "Rang Nat.": "527",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0801227Z",
+      "Nom": "SILVA MATTEO",
+      "Club": "0103035",
+      "Ville": "DOMPIERRE",
+      "S1": "530",
+      "S2": "522",
+      "S3": "504",
+      "Moy.": "518"
+    },
+    {
+      "Rang Nat.": "528",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0938924V",
@@ -6692,7 +6887,33 @@
       "Moy.": "518"
     },
     {
-      "Rang Nat.": "514",
+      "Rang Nat.": "529",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0826997K",
+      "Nom": "COLLET-MONTAUFRAY DAMIEN",
+      "Club": "1253081",
+      "Ville": "LE GENEST ST ISLE",
+      "S1": "533",
+      "S2": "512",
+      "S3": "508",
+      "Moy.": "517"
+    },
+    {
+      "Rang Nat.": "530",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0808778G",
+      "Nom": "BERNARD JEROME",
+      "Club": "1244027",
+      "Ville": "MONTOIR DE BRETAGNE",
+      "S1": "528",
+      "S2": "516",
+      "S3": "507",
+      "Moy.": "517"
+    },
+    {
+      "Rang Nat.": "531",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0831392M",
@@ -6705,20 +6926,20 @@
       "Moy.": "517"
     },
     {
-      "Rang Nat.": "515",
+      "Rang Nat.": "532",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0801227Z",
-      "Nom": "SILVA MATTEO",
-      "Club": "0103035",
-      "Ville": "DOMPIERRE",
-      "S1": "530",
-      "S2": "522",
-      "S3": "498",
+      "Licence": "0922351F",
+      "Nom": "SAUVE GUILLAUME",
+      "Club": "1272106",
+      "Ville": "CHATEAU DU LOIR",
+      "S1": "534",
+      "S2": "515",
+      "S3": "499",
       "Moy.": "516"
     },
     {
-      "Rang Nat.": "516",
+      "Rang Nat.": "533",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0890708L",
@@ -6731,7 +6952,7 @@
       "Moy.": "516"
     },
     {
-      "Rang Nat.": "517",
+      "Rang Nat.": "534",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0702826S",
@@ -6744,20 +6965,7 @@
       "Moy.": "516"
     },
     {
-      "Rang Nat.": "518",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0808778G",
-      "Nom": "BERNARD JEROME",
-      "Club": "1244027",
-      "Ville": "MONTOIR DE BRETAGNE",
-      "S1": "516",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "516"
-    },
-    {
-      "Rang Nat.": "519",
+      "Rang Nat.": "535",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1056352Q",
@@ -6770,7 +6978,20 @@
       "Moy.": "515"
     },
     {
-      "Rang Nat.": "520",
+      "Rang Nat.": "536",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0794949A",
+      "Nom": "LE FLEM BASTIEN",
+      "Club": "1244036",
+      "Ville": "LA TURBALLE",
+      "S1": "515",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "515"
+    },
+    {
+      "Rang Nat.": "537",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0764570E",
@@ -6783,7 +7004,7 @@
       "Moy.": "514"
     },
     {
-      "Rang Nat.": "521",
+      "Rang Nat.": "538",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0970085R",
@@ -6796,7 +7017,7 @@
       "Moy.": "514"
     },
     {
-      "Rang Nat.": "522",
+      "Rang Nat.": "539",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0015593Z",
@@ -6809,7 +7030,7 @@
       "Moy.": "513"
     },
     {
-      "Rang Nat.": "523",
+      "Rang Nat.": "540",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0015885S",
@@ -6822,7 +7043,7 @@
       "Moy.": "513"
     },
     {
-      "Rang Nat.": "524",
+      "Rang Nat.": "541",
       "Rang Reg.": "43",
       "Rang Dep.": "",
       "Licence": "0953745E",
@@ -6835,7 +7056,20 @@
       "Moy.": "512"
     },
     {
-      "Rang Nat.": "525",
+      "Rang Nat.": "542",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1027760Y",
+      "Nom": "VARAIN JEREMY",
+      "Club": "0877072",
+      "Ville": "BRIE COMTE ROBERT",
+      "S1": "512",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "512"
+    },
+    {
+      "Rang Nat.": "543",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0852442T",
@@ -6848,33 +7082,7 @@
       "Moy.": "511"
     },
     {
-      "Rang Nat.": "526",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0631554X",
-      "Nom": "BLAIS CEDRIC",
-      "Club": "1384139",
-      "Ville": "L'ISLE SUR LA SORGUE",
-      "S1": "522",
-      "S2": "514",
-      "S3": "495",
-      "Moy.": "510"
-    },
-    {
-      "Rang Nat.": "527",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0826997K",
-      "Nom": "COLLET-MONTAUFRAY DAMIEN",
-      "Club": "1253081",
-      "Ville": "LE GENEST ST ISLE",
-      "S1": "512",
-      "S2": "508",
-      "S3": "0",
-      "Moy.": "510"
-    },
-    {
-      "Rang Nat.": "528",
+      "Rang Nat.": "544",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0763914S",
@@ -6887,7 +7095,7 @@
       "Moy.": "509"
     },
     {
-      "Rang Nat.": "529",
+      "Rang Nat.": "545",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1052622E",
@@ -6900,7 +7108,7 @@
       "Moy.": "507"
     },
     {
-      "Rang Nat.": "530",
+      "Rang Nat.": "546",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0930927C",
@@ -6913,7 +7121,20 @@
       "Moy.": "505"
     },
     {
-      "Rang Nat.": "531",
+      "Rang Nat.": "547",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0861946Y",
+      "Nom": "WILLEME TITOUAN",
+      "Club": "1033078",
+      "Ville": "LE BOUSCAT",
+      "S1": "527",
+      "S2": "483",
+      "S3": "0",
+      "Moy.": "505"
+    },
+    {
+      "Rang Nat.": "548",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0765311K",
@@ -6926,7 +7147,7 @@
       "Moy.": "504"
     },
     {
-      "Rang Nat.": "532",
+      "Rang Nat.": "549",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0815707N",
@@ -6939,7 +7160,7 @@
       "Moy.": "504"
     },
     {
-      "Rang Nat.": "533",
+      "Rang Nat.": "550",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0815048X",
@@ -6952,7 +7173,20 @@
       "Moy.": "503"
     },
     {
-      "Rang Nat.": "534",
+      "Rang Nat.": "551",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0677465A",
+      "Nom": "BEAU GUILLAUME",
+      "Club": "1064163",
+      "Ville": "BIARRITZ",
+      "S1": "501",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "501"
+    },
+    {
+      "Rang Nat.": "552",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1019728A",
@@ -6965,20 +7199,20 @@
       "Moy.": "500"
     },
     {
-      "Rang Nat.": "535",
+      "Rang Nat.": "553",
       "Rang Reg.": "",
       "Rang Dep.": "",
-      "Licence": "0922351F",
-      "Nom": "SAUVE GUILLAUME",
-      "Club": "1272106",
-      "Ville": "CHATEAU DU LOIR",
-      "S1": "499",
+      "Licence": "1065797X",
+      "Nom": "PERRUCHOT THIBAULT",
+      "Club": "0322015",
+      "Ville": "PORDIC",
+      "S1": "500",
       "S2": "0",
       "S3": "0",
-      "Moy.": "499"
+      "Moy.": "500"
     },
     {
-      "Rang Nat.": "536",
+      "Rang Nat.": "554",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0837829J",
@@ -6991,7 +7225,7 @@
       "Moy.": "497"
     },
     {
-      "Rang Nat.": "537",
+      "Rang Nat.": "555",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1082798U",
@@ -7004,7 +7238,7 @@
       "Moy.": "497"
     },
     {
-      "Rang Nat.": "538",
+      "Rang Nat.": "556",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1017893L",
@@ -7017,7 +7251,7 @@
       "Moy.": "496"
     },
     {
-      "Rang Nat.": "539",
+      "Rang Nat.": "557",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0766654V",
@@ -7030,7 +7264,20 @@
       "Moy.": "493"
     },
     {
-      "Rang Nat.": "540",
+      "Rang Nat.": "558",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0049922N",
+      "Nom": "DANJOU SILVERE",
+      "Club": "0335072",
+      "Ville": "REDON",
+      "S1": "506",
+      "S2": "499",
+      "S3": "468",
+      "Moy.": "491"
+    },
+    {
+      "Rang Nat.": "559",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0956052M",
@@ -7043,7 +7290,7 @@
       "Moy.": "490"
     },
     {
-      "Rang Nat.": "541",
+      "Rang Nat.": "560",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0769298U",
@@ -7056,7 +7303,7 @@
       "Moy.": "490"
     },
     {
-      "Rang Nat.": "542",
+      "Rang Nat.": "561",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0976832Z",
@@ -7069,7 +7316,7 @@
       "Moy.": "489"
     },
     {
-      "Rang Nat.": "543",
+      "Rang Nat.": "562",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1018014C",
@@ -7082,33 +7329,7 @@
       "Moy.": "488"
     },
     {
-      "Rang Nat.": "544",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0049922N",
-      "Nom": "DANJOU SILVERE",
-      "Club": "0335072",
-      "Ville": "REDON",
-      "S1": "506",
-      "S2": "468",
-      "S3": "0",
-      "Moy.": "487"
-    },
-    {
-      "Rang Nat.": "545",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0861946Y",
-      "Nom": "WILLEME TITOUAN",
-      "Club": "1033078",
-      "Ville": "LE BOUSCAT",
-      "S1": "483",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "483"
-    },
-    {
-      "Rang Nat.": "546",
+      "Rang Nat.": "563",
       "Rang Reg.": "44",
       "Rang Dep.": "10",
       "Licence": "0921159K",
@@ -7121,20 +7342,7 @@
       "Moy.": "482"
     },
     {
-      "Rang Nat.": "547",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0639473E",
-      "Nom": "GUERIN MAXIME",
-      "Club": "0221014",
-      "Ville": "DIJON",
-      "S1": "585",
-      "S2": "578",
-      "S3": "279",
-      "Moy.": "480"
-    },
-    {
-      "Rang Nat.": "548",
+      "Rang Nat.": "564",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0590789M",
@@ -7147,7 +7355,7 @@
       "Moy.": "480"
     },
     {
-      "Rang Nat.": "549",
+      "Rang Nat.": "565",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1031183P",
@@ -7160,7 +7368,7 @@
       "Moy.": "479"
     },
     {
-      "Rang Nat.": "550",
+      "Rang Nat.": "566",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0764386E",
@@ -7173,7 +7381,7 @@
       "Moy.": "479"
     },
     {
-      "Rang Nat.": "551",
+      "Rang Nat.": "567",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0979355S",
@@ -7186,7 +7394,33 @@
       "Moy.": "478"
     },
     {
-      "Rang Nat.": "552",
+      "Rang Nat.": "568",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0986930A",
+      "Nom": "BOVAS AIDAN",
+      "Club": "0892206",
+      "Ville": "ANTONY",
+      "S1": "503",
+      "S2": "445",
+      "S3": "0",
+      "Moy.": "474"
+    },
+    {
+      "Rang Nat.": "569",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0750353B",
+      "Nom": "BOULDAIRES KEVIN",
+      "Club": "1249068",
+      "Ville": "DAUMERAY",
+      "S1": "486",
+      "S2": "485",
+      "S3": "449",
+      "Moy.": "473"
+    },
+    {
+      "Rang Nat.": "570",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0591940N",
@@ -7199,7 +7433,20 @@
       "Moy.": "473"
     },
     {
-      "Rang Nat.": "553",
+      "Rang Nat.": "571",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1030142O",
+      "Nom": "HANQUIER ALEXANDRE",
+      "Club": "0437091",
+      "Ville": "TOURS US",
+      "S1": "521",
+      "S2": "424",
+      "S3": "0",
+      "Moy.": "472"
+    },
+    {
+      "Rang Nat.": "572",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0689047P",
@@ -7212,7 +7459,20 @@
       "Moy.": "470"
     },
     {
-      "Rang Nat.": "554",
+      "Rang Nat.": "573",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "0804112K",
+      "Nom": "GUERRERO DORIAN",
+      "Club": "0169178",
+      "Ville": "BRIGNAIS",
+      "S1": "466",
+      "S2": "0",
+      "S3": "0",
+      "Moy.": "466"
+    },
+    {
+      "Rang Nat.": "574",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1059552S",
@@ -7225,7 +7485,7 @@
       "Moy.": "462"
     },
     {
-      "Rang Nat.": "555",
+      "Rang Nat.": "575",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0803643A",
@@ -7238,20 +7498,7 @@
       "Moy.": "457"
     },
     {
-      "Rang Nat.": "556",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0750353B",
-      "Nom": "BOULDAIRES KEVIN",
-      "Club": "1249068",
-      "Ville": "DAUMERAY",
-      "S1": "486",
-      "S2": "449",
-      "S3": "434",
-      "Moy.": "456"
-    },
-    {
-      "Rang Nat.": "557",
+      "Rang Nat.": "576",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0391819R",
@@ -7264,7 +7511,20 @@
       "Moy.": "452"
     },
     {
-      "Rang Nat.": "558",
+      "Rang Nat.": "577",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1033133P",
+      "Nom": "COUPÉ QUENTIN",
+      "Club": "0877063",
+      "Ville": "NANGIS",
+      "S1": "506",
+      "S2": "482",
+      "S3": "360",
+      "Moy.": "449"
+    },
+    {
+      "Rang Nat.": "578",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0007962E",
@@ -7277,20 +7537,7 @@
       "Moy.": "447"
     },
     {
-      "Rang Nat.": "559",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "0986930A",
-      "Nom": "BOVAS AIDAN",
-      "Club": "0892206",
-      "Ville": "ANTONY",
-      "S1": "445",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "445"
-    },
-    {
-      "Rang Nat.": "560",
+      "Rang Nat.": "579",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0598777V",
@@ -7303,7 +7550,7 @@
       "Moy.": "444"
     },
     {
-      "Rang Nat.": "561",
+      "Rang Nat.": "580",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1091795V",
@@ -7316,7 +7563,7 @@
       "Moy.": "443"
     },
     {
-      "Rang Nat.": "562",
+      "Rang Nat.": "581",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0873528M",
@@ -7329,7 +7576,7 @@
       "Moy.": "437"
     },
     {
-      "Rang Nat.": "563",
+      "Rang Nat.": "582",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1060220K",
@@ -7342,7 +7589,7 @@
       "Moy.": "435"
     },
     {
-      "Rang Nat.": "564",
+      "Rang Nat.": "583",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0783987K",
@@ -7355,20 +7602,7 @@
       "Moy.": "431"
     },
     {
-      "Rang Nat.": "565",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "1033133P",
-      "Nom": "COUPÉ QUENTIN",
-      "Club": "0877063",
-      "Ville": "NANGIS",
-      "S1": "482",
-      "S2": "360",
-      "S3": "0",
-      "Moy.": "421"
-    },
-    {
-      "Rang Nat.": "566",
+      "Rang Nat.": "584",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1079592M",
@@ -7381,7 +7615,20 @@
       "Moy.": "421"
     },
     {
-      "Rang Nat.": "567",
+      "Rang Nat.": "585",
+      "Rang Reg.": "",
+      "Rang Dep.": "",
+      "Licence": "1078589X",
+      "Nom": "CHATELIER AURELIEN",
+      "Club": "0760206",
+      "Ville": "MONTAGNY STE FELICITE",
+      "S1": "466",
+      "S2": "364",
+      "S3": "0",
+      "Moy.": "415"
+    },
+    {
+      "Rang Nat.": "586",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0864361Y",
@@ -7394,7 +7641,7 @@
       "Moy.": "405"
     },
     {
-      "Rang Nat.": "568",
+      "Rang Nat.": "587",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0957579X",
@@ -7407,20 +7654,7 @@
       "Moy.": "390"
     },
     {
-      "Rang Nat.": "569",
-      "Rang Reg.": "",
-      "Rang Dep.": "",
-      "Licence": "1078589X",
-      "Nom": "CHATELIER AURELIEN",
-      "Club": "0760206",
-      "Ville": "MONTAGNY STE FELICITE",
-      "S1": "364",
-      "S2": "0",
-      "S3": "0",
-      "Moy.": "364"
-    },
-    {
-      "Rang Nat.": "570",
+      "Rang Nat.": "588",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0885834N",
@@ -7433,7 +7667,7 @@
       "Moy.": "354"
     },
     {
-      "Rang Nat.": "571",
+      "Rang Nat.": "589",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0781250K",
@@ -7446,7 +7680,7 @@
       "Moy.": "341"
     },
     {
-      "Rang Nat.": "572",
+      "Rang Nat.": "590",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0814626N",
@@ -7459,7 +7693,7 @@
       "Moy.": "334"
     },
     {
-      "Rang Nat.": "573",
+      "Rang Nat.": "591",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "1040410M",
@@ -7472,7 +7706,7 @@
       "Moy.": "302"
     },
     {
-      "Rang Nat.": "574",
+      "Rang Nat.": "592",
       "Rang Reg.": "",
       "Rang Dep.": "",
       "Licence": "0737550K",
